@@ -1,0 +1,955 @@
+#version	2026112801
+package	level	ru	uk	en
+android.autoinstalls.config.samsung	ok	Samsung: доустанавливает «рекомендованные» приложения	Samsung: доінстальовує «рекомендовані» застосунки	Samsung: installs “recommended” apps
+cn.oneplus.photos	ok	OnePlus: «Снято на OnePlus» (Китай)	OnePlus: «Знято на OnePlus» (Китай)	OnePlus: Shot on OnePlus (China)
+cn.wps.moffice.lite.abroad.transsion	ask	Infinix/Tecno: просмотр документов WPS	Infinix/Tecno: перегляд документів WPS	Infinix/Tecno: WPS viewer
+com.LogiaGroup.LogiaDeck	ok	Logia: доустановка приложений (реклама)	Logia: доінсталяція застосунків (реклама)	Logia: app installer (ads)
+com.afmobi.boomplayer	ask	Boomplay (музыка с рекламой)	Boomplay (музика з рекламою)	Boomplay (music with ads)
+com.agoda.mobile.consumer	ask	Agoda	Agoda	Agoda
+com.alibaba.aliexpresshd	ask	AliExpress	AliExpress	AliExpress
+com.amazon.appmanager	ok	Amazon: установщик приложений	Amazon: інсталятор застосунків	Amazon: app manager
+com.amazon.avod.thirdpartyclient	ask	Amazon Prime Video	Amazon Prime Video	Amazon Prime Video
+com.amazon.kindle	ask	Amazon Kindle	Amazon Kindle	Amazon Kindle
+com.amazon.mShop.android.shopping	ask	Amazon Shopping	Amazon Shopping	Amazon Shopping
+com.amazon.mp3	ask	Amazon Music	Amazon Music	Amazon Music
+com.amazon.venezia	ask	Amazon Appstore	Amazon Appstore	Amazon Appstore
+com.android.bips	ask	Android: встроенная служба печати	Android: вбудована служба друку	Android: default print service
+com.android.bookmarkprovider	base	Android: закладки старого браузера	Android: закладки старого браузера	Android: old browser bookmarks
+com.android.calculator2	ask	Android: калькулятор	Android: калькулятор	Android: calculator
+com.android.calendar	ask	Android: календарь	Android: календар	Android: calendar
+com.android.calllogbackup	ask	Android: резервная копия журнала звонков	Android: резервна копія журналу дзвінків	Android: call log backup
+com.android.carrierdefaultapp	base	Android: уведомления оператора	Android: сповіщення оператора	Android: carrier default app
+com.android.chrome	ask	Google Chrome	Google Chrome	Google Chrome
+com.android.cts.ctsshim	base	Android: служба тестов совместимости	Android: служба тестів сумісності	Android: CTS shim
+com.android.cts.priv.ctsshim	base	Android: служба тестов совместимости	Android: служба тестів сумісності	Android: CTS shim
+com.android.deskclock	ask	Android: часы	Android: годинник	Android: clock
+com.android.dreams.basic	ask	Android: заставка «Цвета»	Android: заставка «Кольори»	Android: basic screensaver
+com.android.dreams.phototable	ask	Android: заставка «Фотостол»	Android: заставка «Фотостіл»	Android: photo table screensaver
+com.android.dynsystem	base	Android: динамические системы (для разработчиков)	Android: динамічні системи (для розробників)	Android: dynamic system updates (developers)
+com.android.egg	ask	Android: «пасхалка» в настройках	Android: «великодне яйце» в налаштуваннях	Android: easter egg
+com.android.email	ask	Android: почта	Android: пошта	Android: email
+com.android.fmradio	ask	Android: FM-радио	Android: FM-радіо	Android: FM radio
+com.android.galaxy4	base	Android: старые живые обои	Android: старі живі шпалери	Android: old live wallpaper
+com.android.gallery3d	ask	Android: галерея	Android: галерея	Android: gallery
+com.android.hotwordenrollment.okgoogle	ask	Android: обучение «Окей, Google»	Android: навчання «Окей, Google»	Android: “OK Google” enrollment
+com.android.hotwordenrollment.xgoogle	ask	Android: обучение «Окей, Google»	Android: навчання «Окей, Google»	Android: “OK Google” enrollment
+com.android.htmlviewer	ask	Android: просмотр HTML	Android: перегляд HTML	Android: HTML viewer
+com.android.magicsmoke	base	Android: старые живые обои	Android: старі живі шпалери	Android: old live wallpaper
+com.android.music	ask	Android: музыка	Android: музика	Android: music
+com.android.musicfx	ask	Android: эквалайзер	Android: еквалайзер	Android: equalizer
+com.android.musicvis	base	Android: старые живые обои	Android: старі живі шпалери	Android: old live wallpaper
+com.android.noisefield	base	Android: старые живые обои	Android: старі живі шпалери	Android: old live wallpaper
+com.android.printspooler	ask	Android: очередь печати	Android: черга друку	Android: print spooler
+com.android.providers.partnerbookmarks	ok	Android: закладки партнёров	Android: закладки партнерів	Android: partner bookmarks
+com.android.quicksearchbox	ask	Android: поиск	Android: пошук	Android: search
+com.android.sharedstoragebackup	ask	Android: резервная копия общей памяти	Android: резервна копія спільної пам’яті	Android: shared storage backup
+com.android.simappdialog	base	Android: диалог приложения SIM-карты	Android: діалог застосунку SIM-картки	Android: SIM app dialog
+com.android.soundrecorder	ask	Android: диктофон	Android: диктофон	Android: recorder
+com.android.traceur	base	Android: запись трассировки (для разработчиков)	Android: запис трасування (для розробників)	Android: system tracing (developers)
+com.android.virtualization.terminal	base	Android: терминал Linux (для разработчиков)	Android: термінал Linux (для розробників)	Android: Linux terminal (developers)
+com.android.wallpaper	base	Android: старые живые обои	Android: старі живі шпалери	Android: old live wallpapers
+com.android.wallpaper.holospiral	base	Android: старые живые обои	Android: старі живі шпалери	Android: old live wallpaper
+com.android.wallpaper.livepicker	ask	Android: выбор живых обоев	Android: вибір живих шпалер	Android: live wallpaper picker
+com.android.wallpaperbackup	ask	Android: резервная копия обоев	Android: резервна копія шпалер	Android: wallpaper backup
+com.android.wallpapercropper	ask	Android: обрезка обоев	Android: обрізання шпалер	Android: wallpaper cropper
+com.aura.oobe.samsung.gl	ok	Samsung: предложения приложений при настройке (реклама)	Samsung: пропозиції застосунків під час налаштування (реклама)	Samsung: app offers during setup (ads)
+com.bbk.appstore	ask	vivo: магазин приложений (реклама)	vivo: магазин застосунків (реклама)	vivo: App Store (ads)
+com.bbk.cloud	ask	vivo Cloud	vivo Cloud	vivo Cloud
+com.bbk.iqoo.logsystem	ok	vivo: сбор журналов	vivo: збір журналів	vivo: log system
+com.booking	ask	Booking.com	Booking.com	Booking.com
+com.cleanmaster.mguard	ask	Clean Master (реклама)	Clean Master (реклама)	Clean Master (ads)
+com.coloros.activation	base	OPPO/realme: электронная гарантия	OPPO/realme: електронна гарантія	OPPO/realme: e-warranty
+com.coloros.avastofferwall	ok	OPPO/realme: предложения Avast (реклама)	OPPO/realme: пропозиції Avast (реклама)	OPPO/realme: Avast offer wall (ads)
+com.coloros.backuprestore	ask	OPPO/realme: резервное копирование	OPPO/realme: резервне копіювання	OPPO/realme: backup
+com.coloros.calculator	ask	OPPO/realme: калькулятор	OPPO/realme: калькулятор	OPPO/realme: Calculator
+com.coloros.childrenspace	ask	OPPO/realme: «Детское пространство»	OPPO/realme: «Дитячий простір»	OPPO/realme: Kids Space
+com.coloros.cloud	ask	OPPO Cloud	OPPO Cloud	OPPO Cloud
+com.coloros.colordirectservice	ask	OPPO/realme: распознавание экрана (Breeno)	OPPO/realme: розпізнавання екрана (Breeno)	OPPO/realme: screen recognition (Breeno)
+com.coloros.compass2	ask	OPPO/realme: компас	OPPO/realme: компас	OPPO/realme: Compass
+com.coloros.digitalwellbeing	ask	OPPO/realme: «Цифровое благополучие»	OPPO/realme: «Цифрове благополуччя»	OPPO/realme: Digital Wellbeing
+com.coloros.directui	ask	OPPO/realme: Breeno Touch	OPPO/realme: Breeno Touch	OPPO/realme: Breeno Touch
+com.coloros.feedback	ok	OPPO/realme: отзывы и отчёты	OPPO/realme: відгуки та звіти	OPPO/realme: feedback
+com.coloros.floatassistant	ask	OPPO/realme: плавающий помощник	OPPO/realme: плаваючий помічник	OPPO/realme: assistive ball
+com.coloros.focusmode	ask	OPPO/realme: режим концентрации	OPPO/realme: режим концентрації	OPPO/realme: Focus mode
+com.coloros.gamespace	ask	OPPO/realme: игровое пространство	OPPO/realme: ігровий простір	OPPO/realme: Game Space
+com.coloros.gamespaceui	ask	OPPO/realme: игровое пространство (интерфейс)	OPPO/realme: ігровий простір (інтерфейс)	OPPO/realme: Game Space UI
+com.coloros.healthcheck	ask	OPPO/realme: проверка телефона	OPPO/realme: перевірка телефону	OPPO/realme: phone check
+com.coloros.karaoke	ask	OPPO/realme: караоке	OPPO/realme: караоке	OPPO/realme: karaoke
+com.coloros.logkit	ok	OPPO/realme: сбор журналов	OPPO/realme: збір журналів	OPPO/realme: log kit
+com.coloros.logkit.plugin.upload	ok	OPPO/realme: отправка журналов	OPPO/realme: надсилання журналів	OPPO/realme: log upload
+com.coloros.mcs	ask	OPPO/realme: push-уведомления	OPPO/realme: push-сповіщення	OPPO/realme: push messages
+com.coloros.musiclink	ask	OPPO/realme: музыка в авто	OPPO/realme: музика в авто	OPPO/realme: music link
+com.coloros.ocrscanner	ask	OPPO/realme: сканер текста	OPPO/realme: сканер тексту	OPPO/realme: text scanner
+com.coloros.operationManual	ok	OPPO/realme: инструкция	OPPO/realme: інструкція	OPPO/realme: user manual
+com.coloros.operationtips	ok	OPPO/realme: советы	OPPO/realme: поради	OPPO/realme: tips
+com.coloros.oshare	ask	OPPO/realme: обмен файлами OShare	OPPO/realme: обмін файлами OShare	OPPO/realme: OShare
+com.coloros.phonemanager	ask	OPPO/realme: диспетчер телефона	OPPO/realme: диспетчер телефону	OPPO/realme: Phone Manager
+com.coloros.phonenoareainquire	ask	OPPO/realme: регион номера звонящего	OPPO/realme: регіон номера абонента	OPPO/realme: caller region lookup
+com.coloros.pictorial	ok	OPPO/realme: «Журнал» экрана блокировки	OPPO/realme: «Журнал» екрана блокування	OPPO/realme: lock screen magazine
+com.coloros.regservice	base	OPPO/realme: регистрация устройства	OPPO/realme: реєстрація пристрою	OPPO/realme: device registration
+com.coloros.scenemode	ask	OPPO/realme: сценарии	OPPO/realme: сценарії	OPPO/realme: scene modes
+com.coloros.securepay	ask	OPPO/realme: «Безопасная оплата»	OPPO/realme: «Безпечна оплата»	OPPO/realme: secure payment
+com.coloros.sharescreen	ask	OPPO/realme: экран на ПК	OPPO/realme: екран на ПК	OPPO/realme: screen share
+com.coloros.smartdrive	ask	OPPO/realme: режим вождения	OPPO/realme: режим водіння	OPPO/realme: driving mode
+com.coloros.smartsidebar	ask	OPPO/realme: «Умная боковая панель»	OPPO/realme: «Розумна бічна панель»	OPPO/realme: Smart Sidebar
+com.coloros.soundrecorder	ask	OPPO/realme: диктофон	OPPO/realme: диктофон	OPPO/realme: Recorder
+com.coloros.speechassist	ask	OPPO/realme: голосовой помощник Breeno	OPPO/realme: голосовий помічник Breeno	OPPO/realme: Breeno voice assistant
+com.coloros.translate.engine	ask	OPPO/realme: переводчик	OPPO/realme: перекладач	OPPO/realme: translation engine
+com.coloros.video	ask	OPPO/realme: видео	OPPO/realme: відео	OPPO/realme: Video
+com.coloros.wallet	ask	OPPO/realme: кошелёк	OPPO/realme: гаманець	OPPO/realme: wallet
+com.coloros.wallpapers	ask	OPPO/realme: обои	OPPO/realme: шпалери	OPPO/realme: wallpapers
+com.coloros.weather2	ask	OPPO/realme: погода	OPPO/realme: погода	OPPO/realme: Weather
+com.coloros.widget.smallweather	base	OPPO/realme: виджет погоды	OPPO/realme: віджет погоди	OPPO/realme: weather widget
+com.cootek.smartinputv5	ask	Клавиатура TouchPal (реклама)	Клавіатура TouchPal (реклама)	TouchPal keyboard (ads)
+com.debug.loggerui	base	MediaTek: журнал отладки	MediaTek: журнал налагодження	MediaTek: debug logger
+com.digitalturbine.ignite	ok	Digital Turbine: доустановка приложений (реклама)	Digital Turbine: доінсталяція застосунків (реклама)	Digital Turbine: app installer (ads)
+com.dropbox.android	ask	Dropbox	Dropbox	Dropbox
+com.dti.folderlauncher	ok	Digital Turbine: папка «рекомендованных» (реклама)	Digital Turbine: тека «рекомендованих» (реклама)	Digital Turbine: recommended folder (ads)
+com.ebay.mobile	ask	eBay	eBay	eBay
+com.einnovation.temu	ask	Temu	Temu	Temu
+com.epson.mobilephone.samsungprintservice	ask	Epson: служба печати	Epson: служба друку	Epson print service
+com.facebook.katana	ask	Facebook	Facebook	Facebook
+com.facebook.lite	ask	Facebook Lite	Facebook Lite	Facebook Lite
+com.facebook.orca	ask	Facebook Messenger	Facebook Messenger	Facebook Messenger
+com.facemoji.lite.transsion	ask	Infinix/Tecno: клавиатура Facemoji	Infinix/Tecno: клавіатура Facemoji	Infinix/Tecno: Facemoji keyboard
+com.flipboard.app	ok	Flipboard (новости)	Flipboard (новини)	Flipboard (news)
+com.funbase.xradio	ask	Infinix/Tecno: радио WOW FM	Infinix/Tecno: радіо WOW FM	Infinix/Tecno: WOW FM radio
+com.google.android.accessibility.soundamplifier	ask	Усилитель звука (спецвозможности)	Підсилювач звуку (спецможливості)	Sound Amplifier
+com.google.android.accessibility.switchaccess	ask	Управление переключателями (спецвозможности)	Керування перемикачами (спецможливості)	Switch Access
+com.google.android.aicore	ask	Google AICore (ИИ на устройстве)	Google AICore (ШІ на пристрої)	Google AICore (on-device AI)
+com.google.android.apps.access.wifi.consumer	ask	Google Wifi	Google Wifi	Google Wifi
+com.google.android.apps.accessibility.voiceaccess	ask	Голосовое управление (спецвозможности)	Голосове керування (спецможливості)	Voice Access
+com.google.android.apps.adm	ask	Google: «Найти устройство»	Google: «Знайти пристрій»	Google Find My Device
+com.google.android.apps.ads.publisher	ask	Google AdSense	Google AdSense	Google AdSense
+com.google.android.apps.adwords	ask	Google Ads	Google Ads	Google Ads
+com.google.android.apps.aiwallpapers	ask	Pixel: обои с ИИ	Pixel: шпалери з ШІ	Pixel AI wallpapers
+com.google.android.apps.assistant	ask	Google Ассистент Go	Google Асистент Go	Google Assistant Go
+com.google.android.apps.bard	ask	Google Gemini	Google Gemini	Google Gemini
+com.google.android.apps.betterbug	ok	Google: отчёты об ошибках для тестировщиков	Google: звіти про помилки для тестувальників	Google bug reports (testers)
+com.google.android.apps.blogger	ask	Blogger	Blogger	Blogger
+com.google.android.apps.books	ask	Google Play Книги	Google Play Книги	Google Play Books
+com.google.android.apps.carrier.carrierwifi	ask	Wi-Fi оператора	Wi-Fi оператора	Carrier Wi-Fi
+com.google.android.apps.carrier.log	ok	Журналы для оператора	Журнали для оператора	Carrier logging
+com.google.android.apps.cbrsnetworkmonitor	base	Google: монитор сети CBRS (США)	Google: монітор мережі CBRS (США)	Google CBRS network monitor (US)
+com.google.android.apps.chromecast.app	ask	Google Home (Chromecast)	Google Home (Chromecast)	Google Home (Chromecast)
+com.google.android.apps.cloudprint	ok	Виртуальный принтер Google (закрыт)	Віртуальний принтер Google (закритий)	Google Cloud Print (discontinued)
+com.google.android.apps.cultural	ask	Google Искусство и культура	Google Мистецтво та культура	Google Arts & Culture
+com.google.android.apps.currents	ok	Google Currents (закрыт)	Google Currents (закритий)	Google Currents (discontinued)
+com.google.android.apps.diagnosticstool	base	Pixel: диагностика	Pixel: діагностика	Pixel diagnostics
+com.google.android.apps.diagnostictool	base	Pixel: диагностика	Pixel: діагностика	Pixel diagnostics
+com.google.android.apps.docs.editors.docs	ask	Google Документы	Google Документи	Google Docs
+com.google.android.apps.docs.editors.sheets	ask	Google Таблицы	Google Таблиці	Google Sheets
+com.google.android.apps.docs.editors.slides	ask	Google Презентации	Google Презентації	Google Slides
+com.google.android.apps.dreamliner	ask	Pixel Stand	Pixel Stand	Pixel Stand
+com.google.android.apps.dynamite	ask	Google Chat	Google Chat	Google Chat
+com.google.android.apps.fireball	ok	Google Allo (закрыт)	Google Allo (закритий)	Google Allo (discontinued)
+com.google.android.apps.fitness	ask	Google Fit	Google Fit	Google Fit
+com.google.android.apps.gcs	ask	Google: Wi-Fi Assistant	Google: Wi-Fi Assistant	Google Wi-Fi assistant
+com.google.android.apps.genie.geniewidget	ok	Google: виджет новостей и погоды (старый)	Google: віджет новин і погоди (старий)	Google news & weather widget (old)
+com.google.android.apps.giant	ok	Google Analytics	Google Analytics	Google Analytics
+com.google.android.apps.googleassistant	ask	Google Ассистент (ярлык)	Google Асистент (ярлик)	Google Assistant shortcut
+com.google.android.apps.handwriting.ime	ask	Google: рукописный ввод	Google: рукописне введення	Google Handwriting Input
+com.google.android.apps.hangoutsdialer	ok	Hangouts: звонки (закрыт)	Hangouts: дзвінки (закритий)	Hangouts Dialer (discontinued)
+com.google.android.apps.healthdata	ask	Health Connect	Health Connect	Health Connect
+com.google.android.apps.helprtc	base	Google: чат поддержки	Google: чат підтримки	Google help chat
+com.google.android.apps.inbox	ok	Inbox (закрыт)	Inbox (закритий)	Inbox (discontinued)
+com.google.android.apps.inputmethod.hindi	ok	Google: клавиатура хинди	Google: клавіатура гінді	Google Hindi keyboard
+com.google.android.apps.internal.betterbug	ok	Google: отчёты об ошибках для тестировщиков	Google: звіти про помилки для тестувальників	Google bug reports (testers)
+com.google.android.apps.kids.familylink	ask	Google Family Link (для родителей)	Google Family Link (для батьків)	Google Family Link (parents)
+com.google.android.apps.kids.familylinkhelper	ask	Google Family Link (на детском телефоне)	Google Family Link (на дитячому телефоні)	Google Family Link (child phone)
+com.google.android.apps.m4b	ok	Google Street View (старое)	Google Street View (старе)	Google Street View (old)
+com.google.android.apps.magazines	ask	Google Новости	Google Новини	Google News
+com.google.android.apps.mapslite	ask	Google Карты Go	Google Карти Go	Google Maps Go
+com.google.android.apps.mediahome.launcher	ok	Google: медиа-витрина	Google: медіавітрина	Google media home
+com.google.android.apps.meetings	ask	Google Meet	Google Meet	Google Meet
+com.google.android.apps.messaging	ask	Google Сообщения	Google Повідомлення	Google Messages
+com.google.android.apps.navlite	ask	Навигация для Google Карт Go	Навігація для Google Карт Go	Navigation for Google Maps Go
+com.google.android.apps.nbu.files	ask	Google Files	Google Files	Google Files
+com.google.android.apps.nbu.paisa.user	ask	Google Pay (Индия)	Google Pay (Індія)	Google Pay (India)
+com.google.android.apps.paidtasks	ask	Google Opinion Rewards (опросы)	Google Opinion Rewards (опитування)	Google Opinion Rewards
+com.google.android.apps.pdfviewer	ask	Google: просмотр PDF	Google: перегляд PDF	Google PDF Viewer
+com.google.android.apps.photos.scanner	ask	Google Фотосканер	Google Фотосканер	Google PhotoScan
+com.google.android.apps.photosgo	ask	Google Фото Go	Google Фото Go	Google Photos Go
+com.google.android.apps.pixel.creativeassistant	ask	Pixel: Screenshots (ИИ)	Pixel: Screenshots (ШІ)	Pixel Screenshots (AI)
+com.google.android.apps.pixel.support	base	Pixel: поддержка	Pixel: підтримка	Pixel support
+com.google.android.apps.pixelmigrate	ask	Pixel: перенос данных	Pixel: перенесення даних	Pixel data transfer
+com.google.android.apps.plus	ok	Google+ (закрыт)	Google+ (закритий)	Google+ (discontinued)
+com.google.android.apps.podcasts	ask	Google Подкасты (закрыты)	Google Подкасти (закриті)	Google Podcasts (discontinued)
+com.google.android.apps.privacy.wildlife	base	Google: «Конфиденциальность» — подсказки	Google: «Конфіденційність» — підказки	Google privacy tips
+com.google.android.apps.recorder	ask	Google Диктофон	Google Диктофон	Google Recorder
+com.google.android.apps.retaildemo.preload	ok	Демо-режим для магазинов	Демо-режим для магазинів	Retail demo
+com.google.android.apps.santatracker	ok	Google: «Где Санта»	Google: «Де Санта»	Google Santa Tracker
+com.google.android.apps.scone	base	Google: Wi-Fi по беспроводному каналу CBRS	Google: Wi-Fi через канал CBRS	Google CBRS service
+com.google.android.apps.searchlite	ask	Google Go	Google Go	Google Go
+com.google.android.apps.setupwizard.searchselector	base	Google: выбор поиска при настройке	Google: вибір пошуку під час налаштування	Google search selector at setup
+com.google.android.apps.speechservices	ask	Распознавание речи Google	Розпізнавання мовлення Google	Speech Services by Google
+com.google.android.apps.tasks	ask	Google Задачи	Google Завдання	Google Tasks
+com.google.android.apps.tips	ok	Pixel: советы	Pixel: поради	Pixel Tips
+com.google.android.apps.translate	ask	Google Переводчик	Google Перекладач	Google Translate
+com.google.android.apps.tycho	ask	Google Fi (оператор США)	Google Fi (оператор США)	Google Fi (US carrier)
+com.google.android.apps.uploader	ok	Google: загрузчик (старый)	Google: завантажувач (старий)	Google uploader (old)
+com.google.android.apps.vega	ok	Google: служба для ТВ	Google: служба для ТБ	Google TV service
+com.google.android.apps.walletnfcrel	ask	Google Кошелёк	Google Гаманець	Google Wallet
+com.google.android.apps.wallpaper	ask	Google: обои	Google: шпалери	Google Wallpapers
+com.google.android.apps.wearable.retailattractloop	ok	Демо-режим часов для магазинов	Демо-режим годинника для магазинів	Watch retail demo
+com.google.android.apps.weather	ask	Google Погода	Google Погода	Google Weather
+com.google.android.apps.youtube.creator	ask	YouTube Studio	YouTube Studio	YouTube Studio
+com.google.android.apps.youtube.gaming	ok	YouTube Gaming (закрыт)	YouTube Gaming (закритий)	YouTube Gaming (discontinued)
+com.google.android.apps.youtube.kids	ask	YouTube Детям	YouTube Дітям	YouTube Kids
+com.google.android.apps.youtube.mango	ask	YouTube Go (закрыт)	YouTube Go (закритий)	YouTube Go (discontinued)
+com.google.android.apps.youtube.music.setupwizard	ok	YouTube Music: предложение при настройке	YouTube Music: пропозиція під час налаштування	YouTube Music setup offer
+com.google.android.apps.youtube.vr	ok	YouTube VR	YouTube VR	YouTube VR
+com.google.android.as.oss	ask	Private Compute Services	Private Compute Services	Private Compute Services
+com.google.android.calendar	ask	Google Календарь	Google Календар	Google Calendar
+com.google.android.dreamlinerupdater	ask	Pixel Stand: обновление	Pixel Stand: оновлення	Pixel Stand updater
+com.google.android.email	ask	Почта (старая)	Пошта (стара)	Email (old)
+com.google.android.gallery3d	ask	Галерея (старая)	Галерея (стара)	Gallery (old)
+com.google.android.gm.exchange	ask	Gmail: Exchange	Gmail: Exchange	Gmail Exchange
+com.google.android.gm.lite	ask	Gmail Go	Gmail Go	Gmail Go
+com.google.android.inputmethod.japanese	ask	Google: японская клавиатура	Google: японська клавіатура	Google Japanese keyboard
+com.google.android.inputmethod.korean	ask	Google: корейская клавиатура	Google: корейська клавіатура	Google Korean keyboard
+com.google.android.inputmethod.pinyin	ask	Google: китайская клавиатура	Google: китайська клавіатура	Google Pinyin keyboard
+com.google.android.keep	ask	Google Keep (заметки)	Google Keep (нотатки)	Google Keep (notes)
+com.google.android.markup	ask	Pixel: разметка скриншотов	Pixel: розмітка скриншотів	Pixel Markup
+com.google.android.music	ask	Google Play Музыка (закрыта)	Google Play Музика (закрита)	Google Play Music (discontinued)
+com.google.android.partnersetup	base	Google: настройки партнёра (поиск по умолчанию)	Google: налаштування партнера (пошук за замовчуванням)	Google partner setup
+com.google.android.play.games	ask	Google Play Игры	Google Play Ігри	Google Play Games
+com.google.android.printservice.recommendation	ask	Подбор служб печати	Підбір служб друку	Print service recommendations
+com.google.android.retaildemo	ok	Демо-режим для магазинов	Демо-режим для магазинів	Retail demo mode
+com.google.android.street	ask	Google Просмотр улиц	Google Перегляд вулиць	Google Street View
+com.google.android.tag	ask	Метки NFC	Мітки NFC	NFC tags
+com.google.android.talk	ask	Hangouts (закрыт)	Hangouts (закритий)	Hangouts (discontinued)
+com.google.android.tts	ask	Синтез речи Google	Синтез мовлення Google	Google text-to-speech
+com.google.android.videoeditor	ok	Видеоредактор (старый)	Відеоредактор (старий)	Movie Studio (old)
+com.google.android.vr.home	ok	Google Daydream (закрыт)	Google Daydream (закритий)	Google Daydream (discontinued)
+com.google.android.vr.inputmethod	ok	Google Daydream: клавиатура	Google Daydream: клавіатура	Google Daydream keyboard
+com.google.android.youtube.tv	ask	YouTube для ТВ	YouTube для ТБ	YouTube for TV
+com.google.android.youtube.tvmusic	ask	YouTube Music для ТВ	YouTube Music для ТБ	YouTube Music for TV
+com.google.ar.core	ask	Google Play Services for AR	Google Play Services for AR	Google Play Services for AR
+com.google.ar.lens	ask	Google Объектив	Google Об’єктив	Google Lens
+com.google.audio.hearing.visualization.accessibility.scribe	ask	Расшифровка речи (спецвозможности)	Розшифрування мовлення (спецможливості)	Live Transcribe
+com.google.chromeremotedesktop	ask	Удалённый рабочий стол Chrome	Віддалений робочий стіл Chrome	Chrome Remote Desktop
+com.google.earth	ask	Google Планета Земля	Google Планета Земля	Google Earth
+com.google.mainline.telemetry	base	Google: телеметрия модулей системы	Google: телеметрія модулів системи	Google mainline telemetry
+com.google.samples.apps.cardboarddemo	ok	Google Cardboard (демо)	Google Cardboard (демо)	Google Cardboard demo
+com.google.tango.measure	ok	Google: «Измерение» (закрыто)	Google: «Вимірювання» (закрите)	Google Measure (discontinued)
+com.google.vr.cyclops	ok	Google Cardboard Camera	Google Cardboard Camera	Google Cardboard Camera
+com.google.vr.expeditions	ok	Google Экспедиции (закрыты)	Google Експедиції (закриті)	Google Expeditions (discontinued)
+com.google.vr.vrcore	ok	Google VR (закрыт)	Google VR (закритий)	Google VR Services (discontinued)
+com.google.zxing.client.android	ask	Сканер штрихкодов ZXing	Сканер штрихкодів ZXing	ZXing barcode scanner
+com.heytap.accessory	ask	OPPO/realme: аксессуары	OPPO/realme: аксесуари	OPPO/realme: accessories
+com.heytap.cast	ask	OPPO/realme: трансляция экрана	OPPO/realme: трансляція екрана	OPPO/realme: screen cast
+com.heytap.cloud	ask	HeyTap Cloud	HeyTap Cloud	HeyTap Cloud
+com.heytap.colorfulengine	ask	OPPO/realme: живые обои	OPPO/realme: живі шпалери	OPPO/realme: live wallpapers
+com.heytap.datamigration	ask	OPPO/realme: перенос данных	OPPO/realme: перенесення даних	OPPO/realme: data migration
+com.heytap.habit.analysis	ok	OPPO/realme: анализ привычек (сбор данных)	OPPO/realme: аналіз звичок (збір даних)	OPPO/realme: habit analysis (data)
+com.heytap.headset	ask	OPPO/realme: наушники	OPPO/realme: навушники	OPPO/realme: earbuds
+com.heytap.mcs	ask	OPPO/realme: push-уведомления	OPPO/realme: push-сповіщення	OPPO/realme: push messages
+com.heytap.music	ask	OPPO/realme: музыка	OPPO/realme: музика	OPPO/realme: Music
+com.heytap.mydevices	ask	OPPO/realme: «Мои устройства»	OPPO/realme: «Мої пристрої»	OPPO/realme: My Devices
+com.heytap.openid	base	OPPO/realme: рекламный идентификатор (Китай)	OPPO/realme: рекламний ідентифікатор (Китай)	OPPO/realme: ad ID (China)
+com.heytap.quicksearchbox	ask	OPPO/realme: поиск	OPPO/realme: пошук	OPPO/realme: search
+com.heytap.speechassist	ask	OPPO/realme: голосовой помощник Breeno	OPPO/realme: голосовий помічник Breeno	OPPO/realme: Breeno voice assistant
+com.heytap.themestore	ask	OPPO/realme: темы	OPPO/realme: теми	OPPO/realme: Theme Store
+com.heytap.usercenter	ask	OPPO/realme: аккаунт HeyTap	OPPO/realme: акаунт HeyTap	OPPO/realme: HeyTap account
+com.heytap.yoli	ok	OPPO/realme: короткие видео Yoli	OPPO/realme: короткі відео Yoli	OPPO/realme: Yoli videos
+com.hihonor.android.chr	ok	Honor: журналы связи	Honor: журнали зв’язку	Honor: connectivity logs
+com.hihonor.android.fmradio	ask	Honor: FM-радио	Honor: FM-радіо	Honor: FM radio
+com.hihonor.android.hnupgradeguide	ok	Honor: обучение после обновления	Honor: навчання після оновлення	Honor: upgrade guide
+com.hihonor.android.projectmenu	base	Honor: инженерное меню	Honor: інженерне меню	Honor: engineering menu
+com.hihonor.android.thememanager	ask	Honor: темы	Honor: теми	Honor: themes
+com.hihonor.appmarket	ask	Honor: магазин приложений	Honor: магазин застосунків	Honor: App Market
+com.hihonor.assistant	ask	Honor: помощник YOYO	Honor: помічник YOYO	Honor: YOYO assistant
+com.hihonor.autoinstallapkfrommcc	ok	Honor: доустановка приложений по стране	Honor: доінсталяція застосунків за країною	Honor: country app auto-installer
+com.hihonor.browserhomepage	ok	Honor: домашняя страница браузера партнёра	Honor: домашня сторінка браузера партнера	Honor: partner browser homepage
+com.hihonor.calculator	ask	Honor: калькулятор	Honor: калькулятор	Honor: calculator
+com.hihonor.collectcenter	ok	Honor: сбор данных	Honor: збір даних	Honor: data collection
+com.hihonor.compass	ask	Honor: компас	Honor: компас	Honor: compass
+com.hihonor.detectrepair	ask	Honor: диагностика для ремонта	Honor: діагностика для ремонту	Honor: repair diagnostics
+com.hihonor.game.kitserver	ask	Honor: игровая служба	Honor: ігрова служба	Honor: game kit
+com.hihonor.gameassistant	ask	Honor: игровой помощник	Honor: ігровий помічник	Honor: game assistant
+com.hihonor.hiview	base	Honor: диагностика и отчёты	Honor: діагностика та звіти	Honor: diagnostics & reports
+com.hihonor.hiviewtunnel	base	Honor: отправка диагностики	Honor: надсилання діагностики	Honor: diagnostics tunnel
+com.hihonor.hnstartupguide	ok	Honor: обучение при запуске	Honor: навчання під час запуску	Honor: startup guide
+com.hihonor.lens	ask	Honor: распознавание камерой	Honor: розпізнавання камерою	Honor: lens
+com.hihonor.linktowindowsservice	ask	Honor: связь с Windows	Honor: зв’язок з Windows	Honor: Link to Windows
+com.hihonor.magazine	ok	Honor: «Журнал» экрана блокировки	Honor: «Журнал» екрана блокування	Honor: lock screen magazine
+com.hihonor.mmitest	base	Honor: тест оборудования	Honor: тест обладнання	Honor: hardware test
+com.hihonor.notepad	ask	Honor: заметки	Honor: нотатки	Honor: notes
+com.hihonor.pcassistant	ask	Honor: связь с ПК	Honor: зв’язок з ПК	Honor: PC assistant
+com.hihonor.phoneservice	ask	Honor: служба поддержки	Honor: служба підтримки	Honor: support
+com.hihonor.search	ask	Honor: поиск	Honor: пошук	Honor: search
+com.hihonor.searchservice	ask	Honor: поиск (служба)	Honor: пошук (служба)	Honor: search service
+com.hihonor.soundrecorder	ask	Honor: диктофон	Honor: диктофон	Honor: recorder
+com.hihonor.videoeditor	ask	Honor: видеоредактор	Honor: відеоредактор	Honor: video editor
+com.hp.android.printservice	ask	HP: служба печати	HP: служба друку	HP print service
+com.instagram.android	ask	Instagram	Instagram	Instagram
+com.iqoo.engineermode	base	vivo: инженерное меню	vivo: інженерне меню	vivo: engineer mode
+com.iqoo.website	ask	iQOO: сайт и магазин	iQOO: сайт і магазин	iQOO: website & shop
+com.ironsource.appcloud.oobe.hutchison	ok	ironSource: предложения приложений при настройке (реклама)	ironSource: пропозиції застосунків під час налаштування (реклама)	ironSource: setup app offers (ads)
+com.ironsource.aura.oobe	ok	ironSource: предложения приложений при настройке (реклама)	ironSource: пропозиції застосунків під час налаштування (реклама)	ironSource: setup app offers (ads)
+com.lenovo.leos.appstore	ask	Lenovo: магазин приложений	Lenovo: магазин застосунків	Lenovo: app store
+com.lenovo.leos.cloud.sync	ask	Lenovo: облачная синхронизация	Lenovo: хмарна синхронізація	Lenovo: cloud sync
+com.lenovo.weathercenter	ask	Lenovo: погода	Lenovo: погода	Lenovo: weather
+com.mediatek.duraspeed	ask	MediaTek: DuraSpeed (ускорение)	MediaTek: DuraSpeed (прискорення)	MediaTek: DuraSpeed
+com.mediatek.engineermode	base	MediaTek: инженерное меню	MediaTek: інженерне меню	MediaTek: engineer mode
+com.mediatek.mtklogger	base	MediaTek: журнал отладки	MediaTek: журнал налагодження	MediaTek: MTK logger
+com.mediatek.ygps	base	MediaTek: тест GPS	MediaTek: тест GPS	MediaTek: GPS test
+com.mi.AutoTest	base	Xiaomi: заводские тесты	Xiaomi: заводські тести	Xiaomi: factory tests
+com.mi.android.globalFileexplorer	ask	Xiaomi: проводник	Xiaomi: провідник	Xiaomi: File Manager
+com.mi.android.globalpersonalassistant	ask	Xiaomi: лента виджетов слева	Xiaomi: стрічка віджетів ліворуч	Xiaomi: App vault
+com.mi.appfinder	ask	Xiaomi: поиск приложений	Xiaomi: пошук застосунків	Xiaomi: app finder
+com.mi.emapal	base	Xiaomi: служба для Китая	Xiaomi: служба для Китаю	Xiaomi: China service
+com.mi.global.bbs	ask	Xiaomi Community	Xiaomi Community	Xiaomi Community
+com.mi.global.pocobbs	ask	POCO Community	POCO Community	POCO Community
+com.mi.global.pocostore	ask	POCO Store	POCO Store	POCO Store
+com.mi.global.shop	ask	Xiaomi Store	Xiaomi Store	Xiaomi Store
+com.mi.globalTrendNews	ok	Xiaomi: лента новостей	Xiaomi: стрічка новин	Xiaomi: trending news
+com.mi.healthglobal	ask	Mi Fitness	Mi Fitness	Mi Fitness
+com.mi.liveassistant	ask	Xiaomi: помощник трансляций	Xiaomi: помічник трансляцій	Xiaomi: live assistant
+com.microsoft.bing	ask	Microsoft Bing	Microsoft Bing	Microsoft Bing
+com.microsoft.copilot	ask	Microsoft Copilot	Microsoft Copilot	Microsoft Copilot
+com.microsoft.emmx	ask	Microsoft Edge	Microsoft Edge	Microsoft Edge
+com.microsoft.launcher	ask	Microsoft Launcher	Microsoft Launcher	Microsoft Launcher
+com.microsoft.office.excel	ask	Microsoft Excel	Microsoft Excel	Microsoft Excel
+com.microsoft.office.outlook	ask	Microsoft Outlook	Microsoft Outlook	Microsoft Outlook
+com.microsoft.office.powerpoint	ask	Microsoft PowerPoint	Microsoft PowerPoint	Microsoft PowerPoint
+com.microsoft.office.word	ask	Microsoft Word	Microsoft Word	Microsoft Word
+com.microsoft.teams	ask	Microsoft Teams	Microsoft Teams	Microsoft Teams
+com.microsoft.translator	ask	Microsoft Translator	Microsoft Translator	Microsoft Translator
+com.miui.antispam	ask	Xiaomi: антиспам звонков и SMS	Xiaomi: антиспам дзвінків і SMS	Xiaomi: call & SMS antispam
+com.miui.aod	ask	Xiaomi: Always On Display	Xiaomi: Always On Display	Xiaomi: Always On Display
+com.miui.audioeffect	ask	Xiaomi: звуковые эффекты	Xiaomi: звукові ефекти	Xiaomi: audio effects
+com.miui.audiomonitor	base	Xiaomi: монитор звука	Xiaomi: монітор звуку	Xiaomi: audio monitor
+com.miui.backup	ask	Xiaomi: резервное копирование	Xiaomi: резервне копіювання	Xiaomi: backup
+com.miui.carlink	ask	Xiaomi: подключение к авто	Xiaomi: підключення до авто	Xiaomi: car link
+com.miui.carrierinstructions	base	Xiaomi: инструкции оператора	Xiaomi: інструкції оператора	Xiaomi: carrier instructions
+com.miui.catcherpatch	ok	Xiaomi: сбор данных о сбоях	Xiaomi: збір даних про збої	Xiaomi: crash catcher
+com.miui.cit	base	Xiaomi: тест оборудования (CIT)	Xiaomi: тест обладнання (CIT)	Xiaomi: hardware test (CIT)
+com.miui.cleanmaster	ask	Xiaomi: очистка (Clean Master)	Xiaomi: очищення (Clean Master)	Xiaomi: Clean Master
+com.miui.cloudservice.sysbase	ask	Xiaomi Cloud (служба)	Xiaomi Cloud (служба)	Xiaomi Cloud base
+com.miui.contentcatcher	base	Xiaomi: анализ содержимого экрана	Xiaomi: аналіз вмісту екрана	Xiaomi: content catcher
+com.miui.easygo	ask	Xiaomi: обмен с ПК	Xiaomi: обмін з ПК	Xiaomi: PC link
+com.miui.enbbs	ask	Xiaomi: форум	Xiaomi: форум	Xiaomi forum
+com.miui.extraphoto	ask	Xiaomi: дополнения камеры	Xiaomi: доповнення камери	Xiaomi: camera extras
+com.miui.fmservice	ask	Xiaomi: FM-радио (служба)	Xiaomi: FM-радіо (служба)	Xiaomi: FM radio service
+com.miui.freeform	ask	Xiaomi: плавающие окна	Xiaomi: плаваючі вікна	Xiaomi: floating windows
+com.miui.gallery	ask	Xiaomi: галерея	Xiaomi: галерея	Xiaomi: Gallery
+com.miui.greenguard	ask	Xiaomi: «Зелёная защита» (Китай)	Xiaomi: «Зелений захист» (Китай)	Xiaomi: Green Guard (China)
+com.miui.klo.bugreport	ok	Xiaomi: отчёты об ошибках	Xiaomi: звіти про помилки	Xiaomi: bug reports
+com.miui.maintenancemode	ask	Xiaomi: режим обслуживания (для ремонта)	Xiaomi: режим обслуговування (для ремонту)	Xiaomi: maintenance mode
+com.miui.mediaeditor	ask	Xiaomi: редактор фото и видео	Xiaomi: редактор фото й відео	Xiaomi: media editor
+com.miui.mediaviewer	ask	Xiaomi: просмотр медиа	Xiaomi: перегляд медіа	Xiaomi: media viewer
+com.miui.misightservice	ok	Xiaomi: сбор данных о работе системы	Xiaomi: збір даних про роботу системи	Xiaomi: system insight data
+com.miui.misound	ask	Xiaomi: звук наушников	Xiaomi: звук навушників	Xiaomi: headphone sound
+com.miui.miwallpaper.earth	ask	Xiaomi: живые обои «Земля»	Xiaomi: живі шпалери «Земля»	Xiaomi: Earth live wallpaper
+com.miui.miwallpaper.mars	ask	Xiaomi: живые обои «Марс»	Xiaomi: живі шпалери «Марс»	Xiaomi: Mars live wallpaper
+com.miui.newhome	ok	Xiaomi: лента новостей рабочего стола	Xiaomi: стрічка новин робочого столу	Xiaomi: home feed
+com.miui.newmidrive	ask	Xiaomi: Mi Drive	Xiaomi: Mi Drive	Xiaomi: Mi Drive
+com.miui.nextpay	ask	Xiaomi: оплата	Xiaomi: оплата	Xiaomi: payment
+com.miui.phrase	base	Xiaomi: быстрые фразы	Xiaomi: швидкі фрази	Xiaomi: quick phrases
+com.miui.qr	ask	Xiaomi: сканер QR	Xiaomi: сканер QR	Xiaomi: QR scanner
+com.miui.screenrecorder	ask	Xiaomi: запись экрана	Xiaomi: запис екрана	Xiaomi: screen recorder
+com.miui.smsextra	ask	Xiaomi: «умные» SMS	Xiaomi: «розумні» SMS	Xiaomi: smart SMS
+com.miui.spock	ok	Xiaomi: аналитика	Xiaomi: аналітика	Xiaomi: analytics
+com.miui.thirdappassistant	base	Xiaomi: помощник сторонних приложений	Xiaomi: помічник сторонніх застосунків	Xiaomi: third-party app assistant
+com.miui.touchassistant	ask	Xiaomi: «Сенсорный помощник» (плавающий шар)	Xiaomi: «Сенсорний помічник» (плаваюча куля)	Xiaomi: Quick ball
+com.miui.translation.kingsoft	ok	Xiaomi: перевод Kingsoft (Китай)	Xiaomi: переклад Kingsoft (Китай)	Xiaomi: Kingsoft translation (China)
+com.miui.translation.xmcloud	ask	Xiaomi: облачный перевод	Xiaomi: хмарний переклад	Xiaomi: cloud translation
+com.miui.translation.youdao	ok	Xiaomi: перевод Youdao (Китай)	Xiaomi: переклад Youdao (Китай)	Xiaomi: Youdao translation (China)
+com.miui.translationservice	ask	Xiaomi: служба перевода	Xiaomi: служба перекладу	Xiaomi: translation service
+com.miui.tsmclient	ask	Xiaomi: NFC-карты (Mi Pay)	Xiaomi: NFC-картки (Mi Pay)	Xiaomi: NFC cards (Mi Pay)
+com.miui.tv.analytics	ok	Xiaomi: аналитика	Xiaomi: аналітика	Xiaomi: analytics
+com.miui.uireporter	ok	Xiaomi: отчёты об интерфейсе	Xiaomi: звіти про інтерфейс	Xiaomi: UI reporter
+com.miui.userguide	ok	Xiaomi: руководство пользователя	Xiaomi: посібник користувача	Xiaomi: user guide
+com.miui.video	ask	Mi Видео	Mi Відео	Mi Video
+com.miui.vipservice	ask	Xiaomi: VIP-сервис	Xiaomi: VIP-сервіс	Xiaomi: VIP service
+com.miui.voiceassistoverlay	ask	Xiaomi: голосовой помощник (оформление)	Xiaomi: голосовий помічник (оформлення)	Xiaomi: voice assistant overlay
+com.miui.voicetrigger	ask	Xiaomi: голосовая активация	Xiaomi: голосова активація	Xiaomi: voice trigger
+com.miui.vpnsdkmanager	ask	Xiaomi: VPN-сервис	Xiaomi: VPN-сервіс	Xiaomi: VPN service
+com.miui.vsimcore	ask	Xiaomi: виртуальная SIM (служба)	Xiaomi: віртуальна SIM (служба)	Xiaomi: virtual SIM core
+com.miui.wmsvc	base	Xiaomi: служба (Китай)	Xiaomi: служба (Китай)	Xiaomi: service (China)
+com.miui.zman	ask	Xiaomi: «Защищённые фото»	Xiaomi: «Захищені фото»	Xiaomi: secure photos
+com.mobeam.barcodeService	base	Mobeam: штрихкоды карт лояльности	Mobeam: штрихкоди карток лояльності	Mobeam: loyalty barcodes
+com.monotype.android.font.samsungone	ask	Samsung: шрифт SamsungOne	Samsung: шрифт SamsungOne	Samsung: SamsungOne font
+com.motorola.actions	ask	Motorola: жесты Moto Actions	Motorola: жести Moto Actions	Motorola: Moto Actions
+com.motorola.android.fmradio	ask	Motorola: FM-радио	Motorola: FM-радіо	Motorola: FM radio
+com.motorola.android.nativedropboxagent	ok	Motorola: отправка журналов	Motorola: надсилання журналів	Motorola: log agent
+com.motorola.appforecast	base	Motorola: прогноз запуска приложений	Motorola: прогноз запуску застосунків	Motorola: app forecast
+com.motorola.audiorecorder	ask	Motorola: диктофон	Motorola: диктофон	Motorola: recorder
+com.motorola.brapps	ok	Motorola: доустановка приложений (Бразилия)	Motorola: доінсталяція застосунків (Бразилія)	Motorola: app installer (Brazil)
+com.motorola.bug2go	ok	Motorola: отправка отчётов об ошибках	Motorola: надсилання звітів про помилки	Motorola: Bug2Go reports
+com.motorola.demo	ok	Motorola: демо-режим для магазинов	Motorola: демо-режим для магазинів	Motorola: retail demo
+com.motorola.demo.env	ok	Motorola: демо-режим для магазинов	Motorola: демо-режим для магазинів	Motorola: retail demo
+com.motorola.discovery	ok	Motorola: рекомендации приложений	Motorola: рекомендації застосунків	Motorola: app discovery
+com.motorola.dolby.dolbyui	ask	Motorola: Dolby Audio	Motorola: Dolby Audio	Motorola: Dolby Audio
+com.motorola.fmplayer	ask	Motorola: FM-радио	Motorola: FM-радіо	Motorola: FM radio
+com.motorola.gamemode	ask	Motorola: игровой режим	Motorola: ігровий режим	Motorola: game mode
+com.motorola.genie	ask	Motorola: помощь и советы	Motorola: допомога й поради	Motorola: Device Help
+com.motorola.handwritingcalculator	ask	Motorola: рукописный калькулятор	Motorola: рукописний калькулятор	Motorola: handwriting calculator
+com.motorola.help	ok	Motorola: справка	Motorola: довідка	Motorola: help
+com.motorola.hiddenmenuapp	base	Motorola: скрытое меню	Motorola: приховане меню	Motorola: hidden menu
+com.motorola.iqimotmetrics	ok	Motorola: сбор метрик	Motorola: збір метрик	Motorola: metrics collection
+com.motorola.mobiledesktop	ask	Motorola: Ready For (ПК-режим)	Motorola: Ready For (ПК-режим)	Motorola: Ready For
+com.motorola.moto	ask	Motorola: Moto (жесты и экран)	Motorola: Moto (жести та екран)	Motorola: Moto app
+com.motorola.motocare	ask	Motorola: Moto Care (поддержка)	Motorola: Moto Care (підтримка)	Motorola: Moto Care
+com.motorola.motocit	base	Motorola: тест оборудования	Motorola: тест обладнання	Motorola: hardware test
+com.motorola.motodisplay	ask	Motorola: Moto Display	Motorola: Moto Display	Motorola: Moto Display
+com.motorola.mototour	ok	Motorola: обзор телефона	Motorola: огляд телефону	Motorola: Moto tour
+com.motorola.paks	ok	Motorola: пакеты приложений партнёров	Motorola: пакети застосунків партнерів	Motorola: partner app packs
+com.motorola.paks.notification	ok	Motorola: уведомления о пакетах приложений	Motorola: сповіщення про пакети застосунків	Motorola: app pack notifications
+com.motorola.photoeditor	ask	Motorola: фоторедактор	Motorola: фоторедактор	Motorola: photo editor
+com.motorola.screenshoteditor	ask	Motorola: редактор скриншотов	Motorola: редактор скриншотів	Motorola: screenshot editor
+com.motorola.securevault	ask	Motorola: защищённое хранилище	Motorola: захищене сховище	Motorola: secure vault
+com.motorola.spaces	ask	Motorola: пространства	Motorola: простори	Motorola: spaces
+com.nearme.atlas	ask	OPPO/realme: платежи HeyTap	OPPO/realme: платежі HeyTap	OPPO/realme: HeyTap payments
+com.nearme.browser	ask	OPPO/realme: браузер	OPPO/realme: браузер	OPPO/realme: browser
+com.nearme.gamecenter	ask	OPPO/realme: игровой центр	OPPO/realme: ігровий центр	OPPO/realme: Game Center
+com.nearme.instant.platform	base	OPPO/realme: мгновенные приложения	OPPO/realme: миттєві застосунки	OPPO/realme: instant apps
+com.nearme.themespace	ask	OPPO/realme: темы	OPPO/realme: теми	OPPO/realme: Themes
+com.nearme.themestore	ask	OPPO/realme: темы	OPPO/realme: теми	OPPO/realme: Theme Store
+com.netflix.mediaclient	ask	Netflix	Netflix	Netflix
+com.oneplus.accessory	ask	OnePlus: аксессуары	OnePlus: аксесуари	OnePlus: accessories
+com.oneplus.applocker	ask	OnePlus: блокировка приложений	OnePlus: блокування застосунків	OnePlus: app locker
+com.oneplus.brickmode	ask	OnePlus: «Дзен-режим»	OnePlus: «Дзен-режим»	OnePlus: Zen mode
+com.oneplus.bttestmode	base	OnePlus: тест Bluetooth	OnePlus: тест Bluetooth	OnePlus: Bluetooth test
+com.oneplus.calculator	ask	OnePlus: калькулятор	OnePlus: калькулятор	OnePlus: Calculator
+com.oneplus.card	ask	OnePlus: карты (кошелёк)	OnePlus: картки (гаманець)	OnePlus: card pack
+com.oneplus.collectiondata	ok	OnePlus: сбор данных	OnePlus: збір даних	OnePlus: data collection
+com.oneplus.diagnosemanager	base	OnePlus: диагностика	OnePlus: діагностика	OnePlus: diagnostics
+com.oneplus.engmode	base	OnePlus: инженерное меню	OnePlus: інженерне меню	OnePlus: engineer mode
+com.oneplus.factorymode	base	OnePlus: заводской режим	OnePlus: заводський режим	OnePlus: factory mode
+com.oneplus.factorymode.specialtest	base	OnePlus: заводские тесты	OnePlus: заводські тести	OnePlus: factory tests
+com.oneplus.gamespace	ask	OnePlus: игровой режим	OnePlus: ігровий режим	OnePlus: Game Space
+com.oneplus.iconpack.circle	base	OnePlus: круглые значки	OnePlus: круглі значки	OnePlus: circle icon pack
+com.oneplus.iconpack.oneplush2	base	OnePlus: значки Hydrogen	OnePlus: значки Hydrogen	OnePlus: Hydrogen icon pack
+com.oneplus.iconpack.onepluso2	base	OnePlus: значки Oxygen	OnePlus: значки Oxygen	OnePlus: Oxygen icon pack
+com.oneplus.iconpack.square	base	OnePlus: квадратные значки	OnePlus: квадратні значки	OnePlus: square icon pack
+com.oneplus.membership	ask	OnePlus: программа лояльности	OnePlus: програма лояльності	OnePlus: membership
+com.oneplus.note	ask	OnePlus: заметки	OnePlus: нотатки	OnePlus: Notes
+com.oneplus.opbugreportlite	ok	OnePlus: отчёты об ошибках	OnePlus: звіти про помилки	OnePlus: bug report
+com.oneplus.opshelf	ask	OnePlus: полка виджетов	OnePlus: полиця віджетів	OnePlus: Shelf
+com.oneplus.opsports	ok	OnePlus: спортивные новости	OnePlus: спортивні новини	OnePlus: sports
+com.oneplus.opwlb	ask	OnePlus: баланс работы и отдыха	OnePlus: баланс роботи й відпочинку	OnePlus: work-life balance
+com.oneplus.screenrecord	ask	OnePlus: запись экрана	OnePlus: запис екрана	OnePlus: screen recorder
+com.oneplus.soundrecorder	ask	OnePlus: диктофон	OnePlus: диктофон	OnePlus: Recorder
+com.oneplus.store	ask	OnePlus Store	OnePlus Store	OnePlus Store
+com.oneplus.twspods	ask	OnePlus: наушники	OnePlus: навушники	OnePlus: earbuds
+com.opera.browser	ask	Opera	Opera	Opera
+com.opera.mini.native	ask	Opera Mini	Opera Mini	Opera Mini
+com.opera.preinstall	ok	Opera: доустановка	Opera: доінсталяція	Opera: preinstaller
+com.oplus.aicall	ask	OPPO/realme: ИИ-звонки	OPPO/realme: ШІ-дзвінки	OPPO/realme: AI calls
+com.oplus.aimemory	ask	OPPO/realme: ИИ-память	OPPO/realme: ШІ-пам’ять	OPPO/realme: AI memory
+com.oplus.aipaint	ask	OPPO/realme: ИИ-рисование	OPPO/realme: ШІ-малювання	OPPO/realme: AI paint
+com.oplus.aiwriter	ask	OPPO/realme: ИИ-тексты	OPPO/realme: ШІ-тексти	OPPO/realme: AI writer
+com.oplus.bttestmode	base	OPPO/realme: тест Bluetooth	OPPO/realme: тест Bluetooth	OPPO/realme: Bluetooth test
+com.oplus.callrecorder	ask	OPPO/realme: запись звонков	OPPO/realme: запис дзвінків	OPPO/realme: call recorder
+com.oplus.cast	ask	OPPO/realme: трансляция экрана	OPPO/realme: трансляція екрана	OPPO/realme: screen cast
+com.oplus.crashbox	ok	OPPO/realme: сбор данных о сбоях	OPPO/realme: збір даних про збої	OPPO/realme: crash box
+com.oplus.customize.coreapp	base	OPPO/realme: настройки оператора и региона	OPPO/realme: налаштування оператора й регіону	OPPO/realme: carrier & region customization
+com.oplus.engineercamera	base	OPPO/realme: инженерный тест камеры	OPPO/realme: інженерний тест камери	OPPO/realme: engineer camera test
+com.oplus.engineermode	base	OPPO/realme: инженерное меню	OPPO/realme: інженерне меню	OPPO/realme: engineer mode
+com.oplus.engineermodeforflipkart	ok	OPPO/realme: инженерное меню Flipkart (Индия)	OPPO/realme: інженерне меню Flipkart (Індія)	OPPO/realme: Flipkart engineer mode (India)
+com.oplus.engineernetwork	base	OPPO/realme: инженерный тест сети	OPPO/realme: інженерний тест мережі	OPPO/realme: engineer network test
+com.oplus.games	ask	OPPO/realme: игры	OPPO/realme: ігри	OPPO/realme: Games
+com.oplus.interconnectcollectkit	ok	OPPO/realme: сбор данных о связанных устройствах	OPPO/realme: збір даних про пов’язані пристрої	OPPO/realme: interconnect data collector
+com.oplus.kekepay	ask	OPPO/realme: оплата	OPPO/realme: оплата	OPPO/realme: pay
+com.oplus.keyguard.clock.magazine	ok	OPPO/realme: часы экрана блокировки «Журнал»	OPPO/realme: годинник екрана блокування «Журнал»	OPPO/realme: magazine lock screen clock
+com.oplus.lfeh	base	OPPO/realme: служба для Индии	OPPO/realme: служба для Індії	OPPO/realme: India service
+com.oplus.logkit	ok	OPPO/realme: сбор журналов	OPPO/realme: збір журналів	OPPO/realme: log kit
+com.oplus.mediacontroller	ask	OPPO/realme: управление медиа	OPPO/realme: керування медіа	OPPO/realme: media controller
+com.oplus.melody	ask	OPPO/realme: наушники	OPPO/realme: навушники	OPPO/realme: earbuds
+com.oplus.ocar	ask	OPPO/realme: подключение к авто	OPPO/realme: підключення до авто	OPPO/realme: car link
+com.oplus.ocloud	ask	OPPO Cloud	OPPO Cloud	OPPO Cloud
+com.oplus.omoji	ok	OPPO/realme: Omoji (аватары)	OPPO/realme: Omoji (аватари)	OPPO/realme: Omoji avatars
+com.oplus.onetrace	ok	OPPO/realme: трассировка (отладка)	OPPO/realme: трасування (налагодження)	OPPO/realme: trace (debug)
+com.oplus.padconnect	ask	OPPO/realme: связь с планшетом	OPPO/realme: зв’язок із планшетом	OPPO/realme: tablet connect
+com.oplus.pay	ask	OPPO/realme: оплата	OPPO/realme: оплата	OPPO/realme: pay
+com.oplus.phonenoareainquire	ask	OPPO/realme: регион номера звонящего	OPPO/realme: регіон номера абонента	OPPO/realme: caller region lookup
+com.oplus.postmanservice	base	OPPO/realme: отправка диагностики	OPPO/realme: надсилання діагностики	OPPO/realme: diagnostics sender
+com.oplus.powermonitor	base	OPPO/realme: монитор энергопотребления	OPPO/realme: монітор енергоспоживання	OPPO/realme: power monitor
+com.oplus.qualityprotect	base	OPPO/realme: контроль качества (журналы)	OPPO/realme: контроль якості (журнали)	OPPO/realme: quality protect (logs)
+com.oplus.statistics.rom	ok	OPPO/realme: сбор статистики	OPPO/realme: збір статистики	OPPO/realme: statistics
+com.oplus.stdid	base	OPPO/realme: идентификаторы для рекламы (Китай)	OPPO/realme: ідентифікатори для реклами (Китай)	OPPO/realme: ad identifiers (China)
+com.oplus.studycenter	ok	OPPO/realme: учебный центр (Китай)	OPPO/realme: навчальний центр (Китай)	OPPO/realme: study center (China)
+com.oplus.themestore	ask	OPPO/realme: темы	OPPO/realme: теми	OPPO/realme: Theme Store
+com.oplus.vip	ask	OPPO/realme: VIP-сервис	OPPO/realme: VIP-сервіс	OPPO/realme: VIP service
+com.oplus.wallpapers	ask	OPPO/realme: обои	OPPO/realme: шпалери	OPPO/realme: wallpapers
+com.oplus.wifitest	base	OPPO/realme: тест Wi-Fi	OPPO/realme: тест Wi-Fi	OPPO/realme: Wi-Fi test
+com.oppo.atlas	ask	OPPO: платежи	OPPO: платежі	OPPO: payments
+com.oppo.bttestmode	base	OPPO: тест Bluetooth	OPPO: тест Bluetooth	OPPO: Bluetooth test
+com.oppo.criticallog	ok	OPPO: журнал сбоев	OPPO: журнал збоїв	OPPO: critical log
+com.oppo.ctautoregist	ok	OPPO: авторегистрация China Telecom	OPPO: автореєстрація China Telecom	OPPO: China Telecom auto-registration
+com.oppo.customize	base	OPPO: настройки оператора и региона	OPPO: налаштування оператора й регіону	OPPO: carrier customization
+com.oppo.em5g	base	OPPO: инженерный режим 5G	OPPO: інженерний режим 5G	OPPO: 5G engineer mode
+com.oppo.engineermode	base	OPPO: инженерное меню	OPPO: інженерне меню	OPPO: engineer mode
+com.oppo.engineermode.camera	base	OPPO: инженерный тест камеры	OPPO: інженерний тест камери	OPPO: engineer camera test
+com.oppo.engineermode.network	base	OPPO: инженерный тест сети	OPPO: інженерний тест мережі	OPPO: engineer network test
+com.oppo.fingerprints.fingerprintsensortest	base	OPPO: тест сканера отпечатка	OPPO: тест сканера відбитка	OPPO: fingerprint sensor test
+com.oppo.freefallingmonitor	base	OPPO: датчик падения (журнал)	OPPO: датчик падіння (журнал)	OPPO: free-fall monitor
+com.oppo.instant.local.service	base	OPPO: мгновенные приложения	OPPO: миттєві застосунки	OPPO: instant apps
+com.oppo.lfeh	base	OPPO: служба для Индии	OPPO: служба для Індії	OPPO: India service
+com.oppo.logkit	ok	OPPO: сбор журналов	OPPO: збір журналів	OPPO: log kit
+com.oppo.logkitsdservice	ok	OPPO: журналы на карту памяти	OPPO: журнали на карту пам’яті	OPPO: log to SD card
+com.oppo.logkitservice	ok	OPPO: сбор журналов (служба)	OPPO: збір журналів (служба)	OPPO: log kit service
+com.oppo.music	ask	OPPO: музыка	OPPO: музика	OPPO: Music
+com.oppo.operationManual	ok	OPPO: инструкция	OPPO: інструкція	OPPO: user manual
+com.oppo.oppopowermonitor	base	OPPO: монитор энергопотребления	OPPO: монітор енергоспоживання	OPPO: power monitor
+com.oppo.partnerbrowsercustomizations	ok	OPPO: настройки браузера от партнёров	OPPO: налаштування браузера від партнерів	OPPO: partner browser customizations
+com.oppo.qualityprotect	base	OPPO: контроль качества (журналы)	OPPO: контроль якості (журнали)	OPPO: quality protect (logs)
+com.oppo.quicksearchbox	ask	OPPO: поиск	OPPO: пошук	OPPO: search
+com.oppo.resmonitor	base	OPPO: монитор ресурсов (журнал)	OPPO: монітор ресурсів (журнал)	OPPO: resource monitor
+com.oppo.rftoolkit	base	OPPO: тест радиомодулей	OPPO: тест радіомодулів	OPPO: RF toolkit
+com.oppo.securepay	ask	OPPO: «Безопасная оплата»	OPPO: «Безпечна оплата»	OPPO: secure payment
+com.oppo.usageDump	ok	OPPO: сбор статистики использования	OPPO: збір статистики використання	OPPO: usage dump
+com.oppo.wifirf	base	OPPO: тест радиомодуля Wi-Fi	OPPO: тест радіомодуля Wi-Fi	OPPO: Wi-Fi RF test
+com.oppo.wifitest	base	OPPO: тест Wi-Fi	OPPO: тест Wi-Fi	OPPO: Wi-Fi test
+com.qiku.android.cleaner	ask	Очистка 360 (реклама)	Очищення 360 (реклама)	360 Cleaner (ads)
+com.qti.qualcomm.datastatusnotification	base	Qualcomm: уведомления о данных	Qualcomm: сповіщення про дані	Qualcomm: data status notification
+com.qualcomm.qti.logkit.lite	base	Qualcomm: сбор журналов	Qualcomm: збір журналів	Qualcomm: log kit
+com.qualcomm.qti.qms.service.connectionsecurity	base	Qualcomm: проверка сетей Wi-Fi	Qualcomm: перевірка мереж Wi-Fi	Qualcomm: Wi-Fi security check
+com.qualcomm.qti.qms.service.telemetry	ok	Qualcomm: телеметрия	Qualcomm: телеметрія	Qualcomm: telemetry
+com.realme.as.music	ask	realme: музыка	realme: музика	realme: Music
+com.realme.link	ask	realme Link (умный дом)	realme Link (розумний дім)	realme Link (smart home)
+com.realme.logtool	ok	realme: сбор журналов	realme: збір журналів	realme: log tool
+com.realme.movieshot	ask	realme: съёмка видео	realme: зйомка відео	realme: movie shot
+com.realme.wellbeing	ask	realme: «Цифровое благополучие»	realme: «Цифрове благополуччя»	realme: Digital Wellbeing
+com.rlk.weathers	ask	Infinix/Tecno: погода	Infinix/Tecno: погода	Infinix/Tecno: weather
+com.samsung.accessory	ask	Samsung: подключение аксессуаров (часы, наушники)	Samsung: підключення аксесуарів (годинник, навушники)	Samsung: accessory link (watch, buds)
+com.samsung.accessory.safiletransfer	ask	Samsung: передача файлов на часы	Samsung: передавання файлів на годинник	Samsung: file transfer to watch
+com.samsung.android.accessibility.talkback	ask	Samsung: TalkBack (озвучивание экрана)	Samsung: TalkBack (озвучення екрана)	Samsung: TalkBack screen reader
+com.samsung.android.airtel.stubapp	ok	Samsung: заглушка Airtel (Индия)	Samsung: заглушка Airtel (Індія)	Samsung: Airtel stub (India)
+com.samsung.android.allshare.service.fileshare	ask	Samsung: обмен файлами (Wi-Fi Direct)	Samsung: обмін файлами (Wi-Fi Direct)	Samsung: file share (Wi-Fi Direct)
+com.samsung.android.allshare.service.mediashare	ask	Samsung: обмен медиа (DLNA)	Samsung: обмін медіа (DLNA)	Samsung: media share (DLNA)
+com.samsung.android.app.advsounddetector	ask	Samsung: распознавание звуков (спецвозможности)	Samsung: розпізнавання звуків (спецможливості)	Samsung: sound detectors (accessibility)
+com.samsung.android.app.appupdater	base	Samsung: обновление встроенных приложений вне Galaxy Store	Samsung: оновлення вбудованих застосунків поза Galaxy Store	Samsung: built-in app updater outside Galaxy Store
+com.samsung.android.app.assistantmenu	ask	Samsung: «Вспомогательное меню» (спецвозможности)	Samsung: «Допоміжне меню» (спецможливості)	Samsung: Assistant menu (accessibility)
+com.samsung.android.app.camera.sticker.facear.preload	ok	Samsung: AR-стикеры камеры	Samsung: AR-стікери камери	Samsung: camera AR stickers
+com.samsung.android.app.camera.sticker.facear3d.preload	ok	Samsung: 3D AR-стикеры камеры	Samsung: 3D AR-стікери камери	Samsung: camera 3D AR stickers
+com.samsung.android.app.camera.sticker.facearavatar.preload	ok	Samsung: AR-аватары камеры	Samsung: AR-аватари камери	Samsung: camera AR avatars
+com.samsung.android.app.camera.sticker.facearframe.preload	ok	Samsung: AR-рамки камеры	Samsung: AR-рамки камери	Samsung: camera AR frames
+com.samsung.android.app.camera.sticker.stamp.preload	ok	Samsung: штампы-стикеры камеры	Samsung: штампи-стікери камери	Samsung: camera stamp stickers
+com.samsung.android.app.clipboardedge	base	Samsung: буфер обмена на боковой панели	Samsung: буфер обміну на бічній панелі	Samsung: clipboard edge panel
+com.samsung.android.app.clockpack	ask	Samsung: циферблаты часов экрана	Samsung: циферблати годинника екрана	Samsung: clock faces pack
+com.samsung.android.app.color	ask	Samsung: цветовые настройки	Samsung: налаштування кольору	Samsung: color adjustment
+com.samsung.android.app.colorblind	ask	Samsung: режим для дальтоников	Samsung: режим для дальтоніків	Samsung: color blindness mode
+com.samsung.android.app.contacts	ask	Samsung: контакты	Samsung: контакти	Samsung: Contacts
+com.samsung.android.app.dofviewer	base	Samsung: просмотр фото с размытием фона	Samsung: перегляд фото з розмиттям фону	Samsung: depth photo viewer
+com.samsung.android.app.dressroom	ok	Samsung: «Примерочная» обоев (реклама тем)	Samsung: «Примірочна» шпалер (реклама тем)	Samsung: wallpaper “Dress room” (theme promo)
+com.samsung.android.app.dtv.dmb	ok	Samsung: мобильное ТВ DMB (Корея)	Samsung: мобільне ТБ DMB (Корея)	Samsung: DMB mobile TV (Korea)
+com.samsung.android.app.earphonetypec	ask	Samsung: наушники USB-C	Samsung: навушники USB-C	Samsung: USB-C earphones
+com.samsung.android.app.episodes	ok	Samsung: «Истории» в галерее	Samsung: «Історії» в галереї	Samsung: Gallery “Stories”
+com.samsung.android.app.galaxyfinder	ask	Samsung: поиск по телефону (Finder)	Samsung: пошук по телефону (Finder)	Samsung: on-device search (Finder)
+com.samsung.android.app.headlines	ok	Samsung: лента новостей	Samsung: стрічка новин	Samsung: news feed
+com.samsung.android.app.interactivepanoramaviewer	base	Samsung: просмотр интерактивных панорам	Samsung: перегляд інтерактивних панорам	Samsung: interactive panorama viewer
+com.samsung.android.app.interpreter	ask	Samsung: переводчик-собеседник	Samsung: перекладач-співрозмовник	Samsung: Interpreter
+com.samsung.android.app.kfa	ok	Samsung: служба для Кореи	Samsung: служба для Кореї	Samsung: Korea-only service
+com.samsung.android.app.ledbackcover	ask	Samsung: светодиодный чехол	Samsung: світлодіодний чохол	Samsung: LED back cover
+com.samsung.android.app.ledcoverdream	ask	Samsung: светодиодный чехол (заставка)	Samsung: світлодіодний чохол (заставка)	Samsung: LED cover screensaver
+com.samsung.android.app.memo	ask	Samsung: заметки (старые)	Samsung: нотатки (старі)	Samsung: memo (old)
+com.samsung.android.app.mhswrappertmo	ok	Samsung: точка доступа T-Mobile (США)	Samsung: точка доступу T-Mobile (США)	Samsung: T-Mobile hotspot (US)
+com.samsung.android.app.mirrorlink	ok	Samsung: MirrorLink (старое подключение к авто)	Samsung: MirrorLink (старе підключення до авто)	Samsung: MirrorLink (old car link)
+com.samsung.android.app.motionpanoramaviewer	base	Samsung: просмотр панорам в движении	Samsung: перегляд панорам у русі	Samsung: motion panorama viewer
+com.samsung.android.app.multiwindow	ask	Samsung: многооконный режим	Samsung: багатовіконний режим	Samsung: multi window
+com.samsung.android.app.news	ok	Samsung: новости	Samsung: новини	Samsung: news
+com.samsung.android.app.notes	ask	Samsung Notes	Samsung Notes	Samsung Notes
+com.samsung.android.app.notes.addons	ask	Samsung Notes: дополнения	Samsung Notes: доповнення	Samsung Notes add-ons
+com.samsung.android.app.panel.naver.v	ok	Samsung: панель Naver	Samsung: панель Naver	Samsung: Naver edge panel
+com.samsung.android.app.parentalcare	ask	Samsung: родительский контроль	Samsung: батьківський контроль	Samsung: parental controls
+com.samsung.android.app.pinboard	ask	Samsung: «Доска» вырезок	Samsung: «Дошка» вирізок	Samsung: Pinboard
+com.samsung.android.app.sbrowseredge	ok	Samsung: панель интернета на боковой панели	Samsung: панель інтернету на бічній панелі	Samsung: Internet edge panel
+com.samsung.android.app.scrollcapture	ask	Samsung: снимок с прокруткой	Samsung: знімок із прокручуванням	Samsung: scroll capture
+com.samsung.android.app.selfmotionpanoramaviewer	base	Samsung: просмотр селфи-панорам	Samsung: перегляд селфі-панорам	Samsung: selfie panorama viewer
+com.samsung.android.app.settings.bixby	ask	Samsung: настройки Bixby	Samsung: налаштування Bixby	Samsung: Bixby settings
+com.samsung.android.app.simplesharing	ask	Samsung: «Поделиться ссылкой»	Samsung: «Поділитися посиланням»	Samsung: link sharing
+com.samsung.android.app.sketchbook	ask	Samsung: альбом для рисования	Samsung: альбом для малювання	Samsung: sketchbook
+com.samsung.android.app.smartcapture	ask	Samsung: умный снимок экрана	Samsung: розумний знімок екрана	Samsung: smart capture
+com.samsung.android.app.smartwidget	ask	Samsung: умные виджеты	Samsung: розумні віджети	Samsung: smart widgets
+com.samsung.android.app.social	ok	Samsung: «Социальная» лента	Samsung: «Соціальна» стрічка	Samsung: social feed
+com.samsung.android.app.soundpicker	ask	Samsung: выбор звуков	Samsung: вибір звуків	Samsung: sound picker
+com.samsung.android.app.storyalbumwidget	ok	Samsung: виджет альбомов-историй	Samsung: віджет альбомів-історій	Samsung: story album widget
+com.samsung.android.app.talkback	ask	Samsung: TalkBack (озвучивание экрана)	Samsung: TalkBack (озвучення екрана)	Samsung: TalkBack screen reader
+com.samsung.android.app.updatecenter	ok	Samsung: доустановка приложений партнёров	Samsung: доінсталяція застосунків партнерів	Samsung: partner app installer
+com.samsung.android.app.vex.scanner	ask	Samsung: сканер документов	Samsung: сканер документів	Samsung: document scanner
+com.samsung.android.app.vrsetupwizards	ok	Samsung: настройка Gear VR	Samsung: налаштування Gear VR	Samsung: Gear VR setup
+com.samsung.android.app.vrsetupwizardstub	ok	Samsung: заглушка настройки Gear VR	Samsung: заглушка налаштування Gear VR	Samsung: Gear VR setup stub
+com.samsung.android.app.watchmanager	ask	Samsung: Galaxy Wearable (часы, наушники)	Samsung: Galaxy Wearable (годинник, навушники)	Samsung: Galaxy Wearable (watch, buds)
+com.samsung.android.app.withtv	ask	Samsung: управление телевизором Samsung	Samsung: керування телевізором Samsung	Samsung: Samsung TV link
+com.samsung.android.applock	ask	Samsung: блокировка приложений	Samsung: блокування застосунків	Samsung: app lock
+com.samsung.android.aremojieditor	ok	Samsung: редактор AR-эмодзи	Samsung: редактор AR-емодзі	Samsung: AR Emoji editor
+com.samsung.android.aware.service	ask	Samsung: Quick Share — поиск устройств	Samsung: Quick Share — пошук пристроїв	Samsung: Quick Share discovery
+com.samsung.android.bixby.agent.dummy	ok	Samsung: заглушка Bixby	Samsung: заглушка Bixby	Samsung: Bixby stub
+com.samsung.android.bixby.es.globalaction	ask	Samsung: Bixby — действия	Samsung: Bixby — дії	Samsung: Bixby actions
+com.samsung.android.bixby.plmsync	ask	Samsung: Bixby — синхронизация	Samsung: Bixby — синхронізація	Samsung: Bixby sync
+com.samsung.android.bixby.service	ask	Samsung: Bixby (служба)	Samsung: Bixby (служба)	Samsung: Bixby service
+com.samsung.android.bixby.voiceinput	ask	Samsung: голосовой ввод Bixby	Samsung: голосове введення Bixby	Samsung: Bixby voice input
+com.samsung.android.bixbyhelper	ask	Samsung: помощник Bixby	Samsung: помічник Bixby	Samsung: Bixby helper
+com.samsung.android.bixbytouch	ask	Samsung: Bixby Touch	Samsung: Bixby Touch	Samsung: Bixby Touch
+com.samsung.android.calendar	ask	Samsung: календарь	Samsung: календар	Samsung: calendar
+com.samsung.android.callassistant	ask	Samsung: помощник звонков (Bixby Text Call)	Samsung: помічник дзвінків (Bixby Text Call)	Samsung: call assistant
+com.samsung.android.carkey	ask	Samsung: цифровой ключ авто	Samsung: цифровий ключ авто	Samsung: digital car key
+com.samsung.android.carlink	ask	Samsung: подключение к авто	Samsung: підключення до авто	Samsung: car link
+com.samsung.android.chnfileshare.kit	ok	Samsung: обмен файлами (Китай)	Samsung: обмін файлами (Китай)	Samsung: file share (China)
+com.samsung.android.coldwalletservice	ask	Samsung: криптокошелёк Blockchain	Samsung: криптогаманець Blockchain	Samsung: Blockchain wallet
+com.samsung.android.digitalkey	ask	Samsung: цифровой ключ	Samsung: цифровий ключ	Samsung: digital key
+com.samsung.android.dkey	ask	Samsung: цифровой ключ	Samsung: цифровий ключ	Samsung: digital key
+com.samsung.android.drivelink.stub	ok	Samsung: заглушка режима вождения	Samsung: заглушка режиму водіння	Samsung: car mode stub
+com.samsung.android.dynamiclock	ok	Samsung: «Динамический экран блокировки»	Samsung: «Динамічний екран блокування»	Samsung: Dynamic Lock Screen
+com.samsung.android.easyMover.Agent	ask	Samsung: Smart Switch (служба)	Samsung: Smart Switch (служба)	Samsung: Smart Switch agent
+com.samsung.android.easysetup	ask	Samsung: быстрое подключение устройств	Samsung: швидке підключення пристроїв	Samsung: device easy setup
+com.samsung.android.email.provider	ask	Samsung Email	Samsung Email	Samsung Email
+com.samsung.android.email.ui	ask	Samsung Email (интерфейс)	Samsung Email (інтерфейс)	Samsung Email UI
+com.samsung.android.email.widget	base	Samsung Email: виджет	Samsung Email: віджет	Samsung Email widget
+com.samsung.android.emojiupdater	base	Samsung: обновление эмодзи	Samsung: оновлення емодзі	Samsung: emoji updater
+com.samsung.android.fast	ask	Samsung: «Защищённый Wi-Fi» (VPN)	Samsung: «Захищений Wi-Fi» (VPN)	Samsung: Secure Wi-Fi (VPN)
+com.samsung.android.forest	ask	Samsung: «Цифровое благополучие»	Samsung: «Цифрове благополуччя»	Samsung: Digital Wellbeing
+com.samsung.android.galaxycontinuity	ask	Samsung: продолжение на других устройствах	Samsung: продовження на інших пристроях	Samsung: continuity across devices
+com.samsung.android.game.gametools	ask	Samsung: игровые инструменты	Samsung: ігрові інструменти	Samsung: Game Tools
+com.samsung.android.gametuner.thin	ask	Samsung: Game Tuner	Samsung: Game Tuner	Samsung: Game Tuner
+com.samsung.android.gearoplugin	ask	Samsung: плагин часов Gear	Samsung: плагін годинника Gear	Samsung: Gear watch plugin
+com.samsung.android.hdmapp	ok	Samsung: сбор диагностики	Samsung: збір діагностики	Samsung: diagnostics collection
+com.samsung.android.hmt.vrshell	ok	Samsung: оболочка Gear VR	Samsung: оболонка Gear VR	Samsung: Gear VR shell
+com.samsung.android.hmt.vrsvc	ok	Samsung: служба Gear VR	Samsung: служба Gear VR	Samsung: Gear VR service
+com.samsung.android.homemode	ask	Samsung: «Дом» (SmartThings)	Samsung: «Дім» (SmartThings)	Samsung: Home mode (SmartThings)
+com.samsung.android.icecone	ok	Samsung: подсказки клавиатуры (стикеры, GIF)	Samsung: підказки клавіатури (стікери, GIF)	Samsung: keyboard suggestions (stickers, GIFs)
+com.samsung.android.inputshare	ask	Samsung: общая клавиатура и мышь	Samsung: спільна клавіатура й миша	Samsung: input sharing
+com.samsung.android.intelligenceservice2	ask	Samsung: «умные» подсказки	Samsung: «розумні» підказки	Samsung: intelligence service
+com.samsung.android.keyguardwallpaperupdator	ok	Samsung: обои экрана блокировки «Динамический экран»	Samsung: шпалери екрана блокування «Динамічний екран»	Samsung: Dynamic Lock Screen wallpapers
+com.samsung.android.kidsinstaller	ask	Samsung: установщик «Детского режима»	Samsung: інсталятор «Дитячого режиму»	Samsung: Kids mode installer
+com.samsung.android.knox.analytics.uploader	ok	Samsung: отправка аналитики Knox	Samsung: надсилання аналітики Knox	Samsung: Knox analytics uploader
+com.samsung.android.knox.containerdesktop	ask	Samsung: Knox — рабочий стол контейнера	Samsung: Knox — робочий стіл контейнера	Samsung: Knox container desktop
+com.samsung.android.location	ask	Samsung: службы местоположения	Samsung: служби місцезнаходження	Samsung: location service
+com.samsung.android.mcfds	ask	Samsung: обмен между устройствами	Samsung: обмін між пристроями	Samsung: cross-device framework
+com.samsung.android.mcfserver	ask	Samsung: обмен между устройствами (сервер)	Samsung: обмін між пристроями (сервер)	Samsung: cross-device server
+com.samsung.android.mdecservice	ask	Samsung: звонки и SMS на других устройствах	Samsung: дзвінки й SMS на інших пристроях	Samsung: calls & texts on other devices
+com.samsung.android.mdx.kit	ask	Samsung: связь с Windows	Samsung: зв’язок з Windows	Samsung: Link to Windows kit
+com.samsung.android.mdx.quickboard	ask	Samsung: быстрая панель связи с ПК	Samsung: швидка панель зв’язку з ПК	Samsung: PC quick board
+com.samsung.android.messaging.extension.chn	ok	Samsung: дополнение сообщений (Китай)	Samsung: доповнення повідомлень (Китай)	Samsung: messages extension (China)
+com.samsung.android.motionphoto.viewer	base	Samsung: просмотр «живых» фото	Samsung: перегляд «живих» фото	Samsung: motion photo viewer
+com.samsung.android.mydevice	ask	Samsung: «Моё устройство»	Samsung: «Мій пристрій»	Samsung: My Device
+com.samsung.android.net.wifi.wifiguider	base	Samsung: подсказки Wi-Fi	Samsung: підказки Wi-Fi	Samsung: Wi-Fi tips
+com.samsung.android.networkdiagnostic	base	Samsung: диагностика сети	Samsung: діагностика мережі	Samsung: network diagnostics
+com.samsung.android.personalpage.service	ask	Samsung: «Личный режим»	Samsung: «Особистий режим»	Samsung: Private mode
+com.samsung.android.photoremasterservice	ask	Samsung: «Ремастер» фото	Samsung: «Ремастер» фото	Samsung: photo remaster
+com.samsung.android.privateshare	ask	Samsung: «Личный обмен»	Samsung: «Особистий обмін»	Samsung: Private Share
+com.samsung.android.radiobasedlocation	ask	Samsung: местоположение по сотовой сети	Samsung: місцезнаходження за стільниковою мережею	Samsung: radio-based location
+com.samsung.android.samsungpassautofill	ask	Samsung Pass: автозаполнение	Samsung Pass: автозаповнення	Samsung Pass autofill
+com.samsung.android.scloud.auth	ask	Samsung Cloud: вход	Samsung Cloud: вхід	Samsung Cloud auth
+com.samsung.android.scloud.backup	ask	Samsung Cloud: резервные копии	Samsung Cloud: резервні копії	Samsung Cloud backup
+com.samsung.android.scloud.sync	ask	Samsung Cloud: синхронизация	Samsung Cloud: синхронізація	Samsung Cloud sync
+com.samsung.android.scpm	ask	Samsung: загрузка правил и настроек с серверов	Samsung: завантаження правил і налаштувань із серверів	Samsung: config & policy downloader
+com.samsung.android.sdk.handwriting	ask	Samsung: распознавание рукописного ввода	Samsung: розпізнавання рукописного введення	Samsung: handwriting recognition
+com.samsung.android.sdm.config	ask	Samsung: загрузка настроек	Samsung: завантаження налаштувань	Samsung: config downloader
+com.samsung.android.securitylogagent	base	Samsung: журнал безопасности (отправка отчётов)	Samsung: журнал безпеки (надсилання звітів)	Samsung: security log agent
+com.samsung.android.service.health	ask	Samsung Health (служба)	Samsung Health (служба)	Samsung Health service
+com.samsung.android.service.livedrawing	ask	Samsung: живые сообщения	Samsung: живі повідомлення	Samsung: live messages
+com.samsung.android.service.pentastic	ask	Samsung: стили S Pen	Samsung: стилі S Pen	Samsung: S Pen styles
+com.samsung.android.service.peoplestripe	base	Samsung: контакты на боковой панели	Samsung: контакти на бічній панелі	Samsung: people edge
+com.samsung.android.service.tagservice	ask	Samsung: метки NFC	Samsung: мітки NFC	Samsung: NFC tags
+com.samsung.android.service.travel	ok	Samsung: путешествия (рекомендации)	Samsung: подорожі (рекомендації)	Samsung: travel suggestions
+com.samsung.android.setting.multisound	ask	Samsung: «Отдельный звук приложения»	Samsung: «Окремий звук застосунку»	Samsung: separate app sound
+com.samsung.android.setupindiaservicestnc	ok	Samsung: условия сервисов для Индии	Samsung: умови сервісів для Індії	Samsung: India services terms
+com.samsung.android.shealthmonitor	ask	Samsung Health Monitor (ЭКГ, давление)	Samsung Health Monitor (ЕКГ, тиск)	Samsung Health Monitor
+com.samsung.android.singletake.service	ask	Samsung: «Один кадр» камеры	Samsung: «Один кадр» камери	Samsung: Single Take
+com.samsung.android.sm_cn	ok	Samsung: обслуживание (Китай)	Samsung: обслуговування (Китай)	Samsung: device care (China)
+com.samsung.android.smartcallprovider	ask	Samsung: Smart Call (определитель спама)	Samsung: Smart Call (визначник спаму)	Samsung: Smart Call (spam ID)
+com.samsung.android.smartface	ask	Samsung: «Умный экран» (не гаснет, пока смотрите)	Samsung: «Розумний екран» (не гасне, поки дивитеся)	Samsung: Smart Stay
+com.samsung.android.smartfitting	base	Samsung: подбор размера окна	Samsung: підбір розміру вікна	Samsung: smart fitting
+com.samsung.android.spay	ask	Samsung Pay / Wallet	Samsung Pay / Wallet	Samsung Pay / Wallet
+com.samsung.android.spayfw	ask	Samsung Pay: служба	Samsung Pay: служба	Samsung Pay framework
+com.samsung.android.spaymini	ask	Samsung Pay Mini	Samsung Pay Mini	Samsung Pay Mini
+com.samsung.android.stickerplugin	base	Samsung: стикеры в камере	Samsung: стікери в камері	Samsung: camera sticker plugin
+com.samsung.android.ststub	ok	Samsung: заглушка SmartThings	Samsung: заглушка SmartThings	Samsung: SmartThings stub
+com.samsung.android.svcagent	base	Samsung: служба опросов и уведомлений	Samsung: служба опитувань і сповіщень	Samsung: service agent (surveys)
+com.samsung.android.svoice	ask	Samsung: S Voice (старый голосовой помощник)	Samsung: S Voice (старий голосовий помічник)	Samsung: S Voice (old assistant)
+com.samsung.android.svoiceime	ask	Samsung: голосовой ввод S Voice	Samsung: голосове введення S Voice	Samsung: S Voice input
+com.samsung.android.tencentwifisecurity	ok	Samsung: защита Wi-Fi Tencent (Китай)	Samsung: захист Wi-Fi Tencent (Китай)	Samsung: Tencent Wi-Fi security (China)
+com.samsung.android.themecenter	ask	Samsung: темы (служба)	Samsung: теми (служба)	Samsung: theme center
+com.samsung.android.tripwidget	ok	Samsung: виджет поездок	Samsung: віджет поїздок	Samsung: trip widget
+com.samsung.android.uds	ask	Samsung: обмен данными для «Режимов»	Samsung: обмін даними для «Режимів»	Samsung: data service for routines
+com.samsung.android.universalswitch	ask	Samsung: «Универсальный переключатель» (спецвозможности)	Samsung: «Універсальний перемикач» (спецможливості)	Samsung: Universal Switch (accessibility)
+com.samsung.android.video	ask	Samsung: видеоплеер	Samsung: відеоплеєр	Samsung: video player
+com.samsung.android.videolist	ask	Samsung: список видео	Samsung: список відео	Samsung: video list
+com.samsung.android.visionarapps	ask	Samsung: Bixby Vision — приложения	Samsung: Bixby Vision — застосунки	Samsung: Bixby Vision apps
+com.samsung.android.visioncloudagent	ask	Samsung: Bixby Vision — облако	Samsung: Bixby Vision — хмара	Samsung: Bixby Vision cloud
+com.samsung.android.voicewakeup	ask	Samsung: голосовая активация	Samsung: голосова активація	Samsung: voice wake-up
+com.samsung.android.weather	ask	Samsung: погода	Samsung: погода	Samsung: Weather
+com.samsung.android.wellbeing	ask	Samsung: «Цифровое благополучие»	Samsung: «Цифрове благополуччя»	Samsung: Digital Wellbeing
+com.samsung.android.widget.pictureframe	base	Samsung: виджет фоторамки	Samsung: віджет фоторамки	Samsung: picture frame widget
+com.samsung.android.widgetapp.yahooedge.finance	ok	Samsung: панель Yahoo Финансы	Samsung: панель Yahoo Фінанси	Samsung: Yahoo Finance edge panel
+com.samsung.android.widgetapp.yahooedge.news	ok	Samsung: панель Yahoo Новости	Samsung: панель Yahoo Новини	Samsung: Yahoo News edge panel
+com.samsung.android.widgetapp.yahooedge.sport	ok	Samsung: панель Yahoo Спорт	Samsung: панель Yahoo Спорт	Samsung: Yahoo Sports edge panel
+com.samsung.android.wifinetworkdiagnostics	base	Samsung: диагностика Wi-Fi	Samsung: діагностика Wi-Fi	Samsung: Wi-Fi diagnostics
+com.samsung.app.highlightplayer	ask	Samsung: видео-нарезки из галереи	Samsung: відеонарізки з галереї	Samsung: highlight video player
+com.samsung.app.newtrim	ask	Samsung: обрезка видео	Samsung: обрізання відео	Samsung: video trimmer
+com.samsung.app.slowmotion	ask	Samsung: редактор замедленного видео	Samsung: редактор сповільненого відео	Samsung: slow-motion editor
+com.samsung.attvvm	ok	Samsung: голосовая почта AT&T (США)	Samsung: голосова пошта AT&T (США)	Samsung: AT&T visual voicemail (US)
+com.samsung.carrier.logcollector	ok	Samsung: сбор журналов для оператора	Samsung: збір журналів для оператора	Samsung: carrier log collector
+com.samsung.chn.apps.devicemanagement	ok	Samsung: управление (Китай)	Samsung: керування (Китай)	Samsung: device management (China)
+com.samsung.crane	ok	Samsung: служба сбора диагностики	Samsung: служба збору діагностики	Samsung: diagnostics collector
+com.samsung.desktopsystemui	ask	Samsung: интерфейс DeX	Samsung: інтерфейс DeX	Samsung: DeX system UI
+com.samsung.discover	ok	Samsung: «Откройте для себя» (рекомендации)	Samsung: «Відкрийте для себе» (рекомендації)	Samsung: Discover (recommendations)
+com.samsung.discover.sep	ok	Samsung: «Откройте для себя» (рекомендации)	Samsung: «Відкрийте для себе» (рекомендації)	Samsung: Discover (recommendations)
+com.samsung.ecomm	ok	Samsung: магазин Samsung Shop	Samsung: магазин Samsung Shop	Samsung: Samsung Shop
+com.samsung.ecomm.global.in	ok	Samsung: магазин Samsung (Индия)	Samsung: магазин Samsung (Індія)	Samsung: Samsung Shop (India)
+com.samsung.everglades.video	ok	Samsung: видео-сервис (старый)	Samsung: відеосервіс (старий)	Samsung: video service (old)
+com.samsung.felicalock	ok	Samsung: FeliCa (Япония)	Samsung: FeliCa (Японія)	Samsung: FeliCa (Japan)
+com.samsung.fresco.logging	ok	Samsung: журнал использования	Samsung: журнал використання	Samsung: usage logging
+com.samsung.gpuwatchapp	base	Samsung: монитор GPU (для разработчиков)	Samsung: монітор GPU (для розробників)	Samsung: GPU watch (developers)
+com.samsung.helphub	ok	Samsung: справка (старая)	Samsung: довідка (стара)	Samsung: help hub (old)
+com.samsung.hidden.china	ok	Samsung: скрытая служба (Китай)	Samsung: прихована служба (Китай)	Samsung: hidden service (China)
+com.samsung.hongbaoassistant	ok	Samsung: «красные конверты» WeChat (Китай)	Samsung: «червоні конверти» WeChat (Китай)	Samsung: WeChat red packets (China)
+com.samsung.inputshare	ask	Samsung: общая клавиатура и мышь	Samsung: спільна клавіатура й миша	Samsung: input sharing
+com.samsung.japan.initonce	ok	Samsung: служба для Японии	Samsung: служба для Японії	Samsung: Japan-only service
+com.samsung.klmsagent	base	Samsung: лицензии Knox	Samsung: ліцензії Knox	Samsung: Knox license agent
+com.samsung.knox.securefolder	ask	Samsung: «Защищённая папка»	Samsung: «Захищена папка»	Samsung: Secure Folder
+com.samsung.knox.securefolder.setuppage	ask	Samsung: настройка «Защищённой папки»	Samsung: налаштування «Захищеної папки»	Samsung: Secure Folder setup
+com.samsung.locationhistory	base	Samsung: история местоположений	Samsung: історія місцезнаходжень	Samsung: location history
+com.samsung.logwriter	base	Samsung: запись журналов (отладка)	Samsung: запис журналів (налагодження)	Samsung: log writer (debug)
+com.samsung.mobiletv	ok	Samsung: мобильное ТВ	Samsung: мобільне ТБ	Samsung: mobile TV
+com.samsung.pickuptutorial	ok	Samsung: обучение жестам	Samsung: навчання жестам	Samsung: gesture tutorial
+com.samsung.preloadapp	ok	Samsung: предустановленные приложения (доустановка)	Samsung: передвстановлені застосунки (доінсталяція)	Samsung: preload app installer
+com.samsung.safetyinformation	base	Samsung: сведения о безопасности	Samsung: відомості про безпеку	Samsung: safety information
+com.samsung.sec.mtv	ok	Samsung: мобильное ТВ	Samsung: мобільне ТБ	Samsung: mobile TV
+com.samsung.slsi.audiologging	base	Samsung: журнал звука (отладка)	Samsung: журнал звуку (налагодження)	Samsung: audio logging (debug)
+com.samsung.slsi.telephony.silentlogging	base	Samsung: журнал связи (отладка)	Samsung: журнал зв’язку (налагодження)	Samsung: telephony logging (debug)
+com.samsung.sprint.chameleon	ok	Samsung: настройки Sprint (США)	Samsung: налаштування Sprint (США)	Samsung: Sprint settings (US)
+com.samsung.storyservice	ok	Samsung: «Истории» (служба)	Samsung: «Історії» (служба)	Samsung: Story service
+com.samsung.systemui.bixby	ask	Samsung: Bixby в панели	Samsung: Bixby на панелі	Samsung: Bixby in system UI
+com.samsung.systemui.bixby2	ask	Samsung: Bixby в панели	Samsung: Bixby на панелі	Samsung: Bixby in system UI
+com.samsung.tmovvm	ok	Samsung: голосовая почта T-Mobile (США)	Samsung: голосова пошта T-Mobile (США)	Samsung: T-Mobile visual voicemail (US)
+com.samsung.visionprovider	ask	Samsung: Bixby Vision — данные	Samsung: Bixby Vision — дані	Samsung: Bixby Vision provider
+com.samsung.vvm	ask	Samsung: визуальная голосовая почта	Samsung: візуальна голосова пошта	Samsung: visual voicemail
+com.sec.allsharecastplayer	ask	Samsung: AllShare Cast	Samsung: AllShare Cast	Samsung: AllShare Cast player
+com.sec.android.Kies	ok	Samsung Kies (старая связь с ПК)	Samsung Kies (старий зв’язок з ПК)	Samsung Kies (old PC link)
+com.sec.android.QRreader	base	Samsung: сканер QR (старый)	Samsung: сканер QR (старий)	Samsung: QR reader (old)
+com.sec.android.allshare.service.controlshare	ask	Samsung: AllShare (старый)	Samsung: AllShare (старий)	Samsung: AllShare (old)
+com.sec.android.allshare.service.fileshare	ask	Samsung: AllShare файлы (старый)	Samsung: AllShare файли (старий)	Samsung: AllShare files (old)
+com.sec.android.allshare.service.mediashare	ask	Samsung: AllShare медиа (старый)	Samsung: AllShare медіа (старий)	Samsung: AllShare media (old)
+com.sec.android.app.DataCreate	base	Samsung: заводская служба	Samsung: заводська служба	Samsung: factory data tool
+com.sec.android.app.FileShareClient	ask	Samsung: Wi-Fi Direct — отправка	Samsung: Wi-Fi Direct — надсилання	Samsung: Wi-Fi Direct sender
+com.sec.android.app.FileShareServer	ask	Samsung: Wi-Fi Direct — приём	Samsung: Wi-Fi Direct — приймання	Samsung: Wi-Fi Direct receiver
+com.sec.android.app.aftersalecamera	base	Samsung: сервисный тест камеры	Samsung: сервісний тест камери	Samsung: service camera test
+com.sec.android.app.applinker	base	Samsung: связка приложений	Samsung: зв’язка застосунків	Samsung: app linker
+com.sec.android.app.bcocr	base	Samsung: распознавание визиток	Samsung: розпізнавання візиток	Samsung: business card OCR
+com.sec.android.app.billing	ask	Samsung: оплата в Galaxy Store	Samsung: оплата в Galaxy Store	Samsung: Galaxy Store billing
+com.sec.android.app.bluetoothtest	base	Samsung: заводской тест Bluetooth	Samsung: заводський тест Bluetooth	Samsung: factory Bluetooth test
+com.sec.android.app.camera.sticker	base	Samsung: стикеры камеры	Samsung: стікери камери	Samsung: camera stickers
+com.sec.android.app.chromecustomizations	ok	Samsung: настройки Chrome от оператора/партнёра	Samsung: налаштування Chrome від оператора/партнера	Samsung: carrier/partner Chrome customizations
+com.sec.android.app.clockpackage	ask	Samsung: часы и будильник	Samsung: годинник і будильник	Samsung: Clock & alarms
+com.sec.android.app.desktoplauncher	ask	Samsung: рабочий стол DeX	Samsung: робочий стіл DeX	Samsung: DeX launcher
+com.sec.android.app.dexonpc	ask	Samsung: DeX для ПК	Samsung: DeX для ПК	Samsung: DeX for PC
+com.sec.android.app.dictionary	ask	Samsung: словарь	Samsung: словник	Samsung: dictionary
+com.sec.android.app.easylauncher	ask	Samsung: «Простой режим» рабочего стола	Samsung: «Простий режим» робочого столу	Samsung: Easy mode launcher
+com.sec.android.app.felicatest	base	Samsung: заводской тест FeliCa	Samsung: заводський тест FeliCa	Samsung: factory FeliCa test
+com.sec.android.app.fm	ask	Samsung: FM-радио	Samsung: FM-радіо	Samsung: FM radio
+com.sec.android.app.gamehub	ask	Samsung: игровой центр (старый)	Samsung: ігровий центр (старий)	Samsung: game hub (old)
+com.sec.android.app.hwmoduletest	base	Samsung: заводской тест модулей	Samsung: заводський тест модулів	Samsung: factory hardware test
+com.sec.android.app.interactivekeyguardtutorial	ok	Samsung: обучение экрану блокировки	Samsung: навчання екрану блокування	Samsung: lock screen tutorial
+com.sec.android.app.kidshome	ask	Samsung: «Детский режим» (Samsung Kids)	Samsung: «Дитячий режим» (Samsung Kids)	Samsung: Samsung Kids
+com.sec.android.app.kies	ok	Samsung Kies (старая связь с ПК)	Samsung Kies (старий зв’язок з ПК)	Samsung Kies (old PC link)
+com.sec.android.app.magnifier	ask	Samsung: лупа	Samsung: лупа	Samsung: magnifier
+com.sec.android.app.minimode.res	base	Samsung: ресурсы «мини-режима»	Samsung: ресурси «міні-режиму»	Samsung: mini mode resources
+com.sec.android.app.mobileprint	ask	Samsung: мобильная печать	Samsung: мобільний друк	Samsung: mobile print
+com.sec.android.app.mt	base	Samsung: служба переводов (старая)	Samsung: служба перекладів (стара)	Samsung: translation service (old)
+com.sec.android.app.music	ask	Samsung: музыка	Samsung: музика	Samsung: Music
+com.sec.android.app.mv.player	ask	Samsung: видеоплеер (старый)	Samsung: відеоплеєр (старий)	Samsung: video player (old)
+com.sec.android.app.myfiles	ask	Samsung: «Мои файлы»	Samsung: «Мої файли»	Samsung: My Files
+com.sec.android.app.ocr	base	Samsung: распознавание текста (старое)	Samsung: розпізнавання тексту (старе)	Samsung: OCR (old)
+com.sec.android.app.personalization	ask	Samsung: персонализация	Samsung: персоналізація	Samsung: personalization
+com.sec.android.app.popupcalculator	ask	Samsung: калькулятор	Samsung: калькулятор	Samsung: Calculator
+com.sec.android.app.quicktool	ask	Samsung: быстрые инструменты (фонарь, линейка)	Samsung: швидкі інструменти (ліхтарик, лінійка)	Samsung: quick tools
+com.sec.android.app.sbrowser.lite	ask	Samsung Internet Lite	Samsung Internet Lite	Samsung Internet Lite
+com.sec.android.app.sbrowsertry	ok	Samsung: «Попробуйте Samsung Internet»	Samsung: «Спробуйте Samsung Internet»	Samsung: “Try Samsung Internet”
+com.sec.android.app.scloud	ask	Samsung Cloud (старый)	Samsung Cloud (старий)	Samsung Cloud (old)
+com.sec.android.app.sns3	ok	Samsung: соцсети (старое)	Samsung: соцмережі (старе)	Samsung: social networks (old)
+com.sec.android.app.snsimagecache	ok	Samsung: кэш соцсетей (старое)	Samsung: кеш соцмереж (старе)	Samsung: social image cache (old)
+com.sec.android.app.soundalive	ask	Samsung: звуковые эффекты SoundAlive	Samsung: звукові ефекти SoundAlive	Samsung: SoundAlive effects
+com.sec.android.app.taskmanager	ask	Samsung: диспетчер задач (старый)	Samsung: диспетчер завдань (старий)	Samsung: task manager (old)
+com.sec.android.app.tourviewer	base	Samsung: просмотр виртуальных туров	Samsung: перегляд віртуальних турів	Samsung: virtual tour viewer
+com.sec.android.app.translator	ask	Samsung: переводчик	Samsung: перекладач	Samsung: translator
+com.sec.android.app.uwbtest	base	Samsung: заводской тест UWB	Samsung: заводський тест UWB	Samsung: factory UWB test
+com.sec.android.app.ve.vebgm	ask	Samsung: музыка для видеоредактора	Samsung: музика для відеоредактора	Samsung: video editor music
+com.sec.android.app.vepreload	ask	Samsung: видеоредактор	Samsung: відеоредактор	Samsung: video editor
+com.sec.android.app.videoplayer	ask	Samsung: видеоплеер	Samsung: відеоплеєр	Samsung: video player
+com.sec.android.app.voicenote	ask	Samsung: диктофон	Samsung: диктофон	Samsung: Voice Recorder
+com.sec.android.app.withtv	ask	Samsung: управление телевизором Samsung	Samsung: керування телевізором Samsung	Samsung: Samsung TV link
+com.sec.android.app.wlantest	base	Samsung: заводской тест Wi-Fi	Samsung: заводський тест Wi-Fi	Samsung: factory Wi-Fi test
+com.sec.android.cloudagent	ask	Samsung: облачные службы (старые)	Samsung: хмарні служби (старі)	Samsung: cloud agent (old)
+com.sec.android.cloudagent.dropboxoobe	ok	Samsung: предложение Dropbox	Samsung: пропозиція Dropbox	Samsung: Dropbox offer
+com.sec.android.cover.ledcover	ask	Samsung: светодиодный чехол	Samsung: світлодіодний чохол	Samsung: LED cover
+com.sec.android.desktopcommunity	ok	Samsung: сообщество DeX	Samsung: спільнота DeX	Samsung: DeX community
+com.sec.android.desktopmode.uiservice	ask	Samsung: режим DeX	Samsung: режим DeX	Samsung: DeX mode
+com.sec.android.dexsystemui	ask	Samsung: интерфейс DeX	Samsung: інтерфейс DeX	Samsung: DeX system UI
+com.sec.android.easyMover.Agent	ask	Samsung: Smart Switch (служба)	Samsung: Smart Switch (служба)	Samsung: Smart Switch agent
+com.sec.android.easyonehand	ask	Samsung: работа одной рукой	Samsung: керування однією рукою	Samsung: one-handed mode
+com.sec.android.gallery3d.panorama360view	base	Samsung: просмотр панорам 360°	Samsung: перегляд панорам 360°	Samsung: 360° panorama viewer
+com.sec.android.game.gamehome	ask	Samsung: Game Launcher (старый)	Samsung: Game Launcher (старий)	Samsung: Game Launcher (old)
+com.sec.android.mimage.gear360editor	ok	Samsung: редактор Gear 360	Samsung: редактор Gear 360	Samsung: Gear 360 editor
+com.sec.android.preloadinstaller	ask	Samsung: установщик предустановленных	Samsung: інсталятор передвстановлених	Samsung: preload installer
+com.sec.android.service.health	ask	Samsung Health (служба, старая)	Samsung Health (служба, стара)	Samsung Health service (old)
+com.sec.android.sidesync30	ask	Samsung: SideSync (старый)	Samsung: SideSync (старий)	Samsung: SideSync (old)
+com.sec.android.splitsound	ask	Samsung: разделение звука	Samsung: розділення звуку	Samsung: split sound
+com.sec.android.usermanual	ok	Samsung: инструкция пользователя	Samsung: інструкція користувача	Samsung: user manual
+com.sec.android.wfds.printplugin	ask	Samsung: печать по Wi-Fi Direct	Samsung: друк через Wi-Fi Direct	Samsung: Wi-Fi Direct print
+com.sec.android.widgetapp.SPlannerAppWidget	base	Samsung: виджет календаря (старый)	Samsung: віджет календаря (старий)	Samsung: calendar widget (old)
+com.sec.android.widgetapp.activeapplicationwidget	ok	Samsung: виджет активных приложений (старый)	Samsung: віджет активних застосунків (старий)	Samsung: active apps widget (old)
+com.sec.android.widgetapp.ap.hero.accuweather	base	Samsung: виджет погоды AccuWeather	Samsung: віджет погоди AccuWeather	Samsung: AccuWeather widget
+com.sec.android.widgetapp.digitalclock	base	Samsung: виджет цифровых часов	Samsung: віджет цифрового годинника	Samsung: digital clock widget
+com.sec.android.widgetapp.diotek.smemo	ok	Samsung: виджет заметок (старый)	Samsung: віджет нотаток (старий)	Samsung: memo widget (old)
+com.sec.android.widgetapp.dualclockdigital	base	Samsung: виджет двойных часов	Samsung: віджет подвійного годинника	Samsung: dual clock widget
+com.sec.android.widgetapp.easymodecontactswidget	base	Samsung: виджет контактов «Простой режим»	Samsung: віджет контактів «Простий режим»	Samsung: easy mode contacts widget
+com.sec.android.widgetapp.samsungapps	ok	Samsung: виджет Galaxy Store	Samsung: віджет Galaxy Store	Samsung: Galaxy Store widget
+com.sec.android.widgetapp.webmanual	ok	Samsung: виджет онлайн-инструкции	Samsung: віджет онлайн-інструкції	Samsung: online manual widget
+com.sec.android.yellowpage	ok	Samsung: «Жёлтые страницы»	Samsung: «Жовті сторінки»	Samsung: Yellow Pages
+com.sec.app.samsungprintservice	ask	Samsung: служба печати	Samsung: служба друку	Samsung: print service
+com.sec.everglades	ok	Samsung: видео-сервис (старый)	Samsung: відеосервіс (старий)	Samsung: video service (old)
+com.sec.everglades.update	ok	Samsung: обновление видео-сервиса (старое)	Samsung: оновлення відеосервісу (старе)	Samsung: video service updater (old)
+com.sec.factory.camera	base	Samsung: заводской тест камеры	Samsung: заводський тест камери	Samsung: factory camera test
+com.sec.factory.cameralyzer	base	Samsung: заводской анализ камеры	Samsung: заводський аналіз камери	Samsung: factory camera analyzer
+com.sec.factory.iris.usercamera	base	Samsung: заводской тест сканера радужки	Samsung: заводський тест сканера райдужки	Samsung: factory iris camera test
+com.sec.hearingadjust	ask	Samsung: Adapt Sound (подстройка звука под слух)	Samsung: Adapt Sound (підлаштування звуку під слух)	Samsung: Adapt Sound
+com.sec.imslogger	base	Samsung: журнал IMS (отладка)	Samsung: журнал IMS (налагодження)	Samsung: IMS logger (debug)
+com.sec.kidsplat.installer	ask	Samsung: установщик «Детского режима» (старый)	Samsung: інсталятор «Дитячого режиму» (старий)	Samsung: Kids installer (old)
+com.sec.readershub	ok	Samsung: Readers Hub (старый)	Samsung: Readers Hub (старий)	Samsung: Readers Hub (old)
+com.sec.tcpdumpservice	base	Samsung: запись сетевого трафика (отладка)	Samsung: запис мережевого трафіку (налагодження)	Samsung: tcpdump service (debug)
+com.sec.yosemite.phone	ok	Samsung: служба оператора (США)	Samsung: служба оператора (США)	Samsung: carrier service (US)
+com.sh.smart.caller	ask	Infinix/Tecno: определитель номера	Infinix/Tecno: визначник номера	Infinix/Tecno: caller ID
+com.spotify.music	ask	Spotify	Spotify	Spotify
+com.ss.android.ugc.trill	ask	TikTok	TikTok	TikTok
+com.swiftkey.swiftkeyconfigurator	base	SwiftKey: настройщик	SwiftKey: налаштувальник	SwiftKey configurator
+com.talpa.hiservice	base	Infinix/Tecno: служба языков	Infinix/Tecno: служба мов	Infinix/Tecno: language service
+com.talpa.share	ask	Infinix/Tecno: XShare (обмен файлами)	Infinix/Tecno: XShare (обмін файлами)	Infinix/Tecno: XShare
+com.tblenovo.lewea	ok	Lenovo: виджет погоды с рекламой	Lenovo: віджет погоди з рекламою	Lenovo: weather widget with ads
+com.touchtype.swiftkey	ask	Клавиатура SwiftKey	Клавіатура SwiftKey	SwiftKey keyboard
+com.transsion.aftersalecalibrationtool	base	Infinix/Tecno: сервисная калибровка	Infinix/Tecno: сервісне калібрування	Infinix/Tecno: after-sale calibration
+com.transsion.agingfunction	base	Infinix/Tecno: заводской тест старения	Infinix/Tecno: заводський тест старіння	Infinix/Tecno: aging test
+com.transsion.aisettings	ask	Infinix/Tecno: настройки ИИ Folax	Infinix/Tecno: налаштування ШІ Folax	Infinix/Tecno: Folax AI settings
+com.transsion.aivoiceassistant	ask	Infinix/Tecno: голосовой помощник Folax	Infinix/Tecno: голосовий помічник Folax	Infinix/Tecno: Folax voice assistant
+com.transsion.aiwallpaper	ask	Infinix/Tecno: обои с ИИ	Infinix/Tecno: шпалери з ШІ	Infinix/Tecno: AI wallpapers
+com.transsion.aiwriting	ask	Infinix/Tecno: ИИ-тексты	Infinix/Tecno: ШІ-тексти	Infinix/Tecno: AI writing
+com.transsion.audioshare	ask	Infinix/Tecno: общий звук	Infinix/Tecno: спільний звук	Infinix/Tecno: audio share
+com.transsion.autotest.factory	base	Infinix/Tecno: заводские тесты	Infinix/Tecno: заводські тести	Infinix/Tecno: factory tests
+com.transsion.avatar	ask	Infinix/Tecno: аватары	Infinix/Tecno: аватари	Infinix/Tecno: avatars
+com.transsion.beezedit	ask	Infinix/Tecno: редактор рингтонов	Infinix/Tecno: редактор рингтонів	Infinix/Tecno: ringtone maker
+com.transsion.calculator	ask	Infinix/Tecno: калькулятор	Infinix/Tecno: калькулятор	Infinix/Tecno: calculator
+com.transsion.carlcare	ask	Infinix/Tecno: сервис Carlcare	Infinix/Tecno: сервіс Carlcare	Infinix/Tecno: Carlcare service
+com.transsion.childmode	ask	Infinix/Tecno: детский режим	Infinix/Tecno: дитячий режим	Infinix/Tecno: kids mode
+com.transsion.chromecustomization	ok	Infinix/Tecno: настройки Chrome от партнёров	Infinix/Tecno: налаштування Chrome від партнерів	Infinix/Tecno: partner Chrome customizations
+com.transsion.deadcycletest	base	Infinix/Tecno: заводской тест	Infinix/Tecno: заводський тест	Infinix/Tecno: factory test
+com.transsion.filemanagerx	ask	Infinix/Tecno: файлы	Infinix/Tecno: файли	Infinix/Tecno: file manager
+com.transsion.fmradio	ask	Infinix/Tecno: FM-радио	Infinix/Tecno: FM-радіо	Infinix/Tecno: FM radio
+com.transsion.health	ask	Infinix/Tecno: здоровье	Infinix/Tecno: здоров’я	Infinix/Tecno: health
+com.transsion.healthlife	ask	Infinix/Tecno: здоровье	Infinix/Tecno: здоров’я	Infinix/Tecno: health
+com.transsion.hiparty	ask	Infinix/Tecno: Hi Party (совместное воспроизведение)	Infinix/Tecno: Hi Party (спільне відтворення)	Infinix/Tecno: Hi Party
+com.transsion.infinix.xclub	ok	Infinix: соцсеть XClub	Infinix: соцмережа XClub	Infinix: XClub social app
+com.transsion.itel.manual	ok	itel: инструкция	itel: інструкція	itel: manual
+com.transsion.kolun.aiservice	base	Infinix/Tecno: тестовая служба ИИ	Infinix/Tecno: тестова служба ШІ	Infinix/Tecno: AI test service
+com.transsion.kolun.assistant	ask	Infinix/Tecno: умный помощник	Infinix/Tecno: розумний помічник	Infinix/Tecno: smart assistant
+com.transsion.letswitch	ask	Infinix/Tecno: перенос данных	Infinix/Tecno: перенесення даних	Infinix/Tecno: phone clone
+com.transsion.magicshow	ok	Infinix/Tecno: видеоплеер с рекламой	Infinix/Tecno: відеоплеєр з рекламою	Infinix/Tecno: video player with ads
+com.transsion.manualguide	ok	Infinix/Tecno: инструкция	Infinix/Tecno: інструкція	Infinix/Tecno: manual
+com.transsion.mol	ask	Infinix/Tecno: переводчик Ella	Infinix/Tecno: перекладач Ella	Infinix/Tecno: Ella Translate
+com.transsion.notebook	ask	Infinix/Tecno: заметки	Infinix/Tecno: нотатки	Infinix/Tecno: notes
+com.transsion.phonemanager	ask	Infinix/Tecno: Phone Master (служба)	Infinix/Tecno: Phone Master (служба)	Infinix/Tecno: Phone Master service
+com.transsion.phonemaster	ask	Infinix/Tecno: Phone Master (очистка, реклама)	Infinix/Tecno: Phone Master (очищення, реклама)	Infinix/Tecno: Phone Master (cleaner, ads)
+com.transsion.plat.appupdate	base	Infinix/Tecno: обновление встроенных приложений	Infinix/Tecno: оновлення вбудованих застосунків	Infinix/Tecno: app updater
+com.transsion.quicktools	base	Infinix/Tecno: тест рабочего стола	Infinix/Tecno: тест робочого столу	Infinix/Tecno: launcher test
+com.transsion.repaircard	base	Infinix/Tecno: электронная гарантия	Infinix/Tecno: електронна гарантія	Infinix/Tecno: e-warranty
+com.transsion.scanningrecharger	ask	Infinix/Tecno: сканер карт пополнения	Infinix/Tecno: сканер карток поповнення	Infinix/Tecno: recharge card scanner
+com.transsion.smartpanel	ask	Infinix/Tecno: умная панель	Infinix/Tecno: розумна панель	Infinix/Tecno: smart panel
+com.transsion.soundrecorder	ask	Infinix/Tecno: диктофон	Infinix/Tecno: диктофон	Infinix/Tecno: recorder
+com.transsion.tecnospot	ok	Tecno: соцсеть Tecno Spot	Tecno: соцмережа Tecno Spot	Tecno: Tecno Spot social app
+com.transsion.teop	base	Infinix/Tecno: служба отладки и журналов	Infinix/Tecno: служба налагодження й журналів	Infinix/Tecno: test & log service
+com.transsion.tips	ok	Infinix/Tecno: советы	Infinix/Tecno: поради	Infinix/Tecno: tips
+com.transsion.tower	base	Infinix/Tecno: тестовая служба	Infinix/Tecno: тестова служба	Infinix/Tecno: test service
+com.transsion.videocallenhancer	ask	Infinix/Tecno: улучшение видеозвонков	Infinix/Tecno: покращення відеодзвінків	Infinix/Tecno: video call enhancer
+com.transsion.vishaplayerhd	ask	Infinix/Tecno: видеоплеер Visha	Infinix/Tecno: відеоплеєр Visha	Infinix/Tecno: Visha player
+com.transsion.wezone	ask	Infinix/Tecno: игровая зона	Infinix/Tecno: ігрова зона	Infinix/Tecno: game zone
+com.transsion.wifiplaytogether	ask	Infinix/Tecno: музыка вместе по Wi-Fi	Infinix/Tecno: музика разом через Wi-Fi	Infinix/Tecno: play together over Wi-Fi
+com.transsnet.moreplus	ok	Infinix/Tecno: соцсеть More+	Infinix/Tecno: соцмережа More+	Infinix/Tecno: More+ social app
+com.vivo.appstore	ask	vivo: магазин приложений (реклама)	vivo: магазин застосунків (реклама)	vivo: App Store (ads)
+com.vivo.assistant	ask	vivo: помощник Jovi	vivo: помічник Jovi	vivo: Jovi assistant
+com.vivo.browser	ask	vivo: браузер (реклама)	vivo: браузер (реклама)	vivo: browser (ads)
+com.vivo.bsptest	base	vivo: заводской тест	vivo: заводський тест	vivo: factory test
+com.vivo.calculator	ask	vivo: калькулятор	vivo: калькулятор	vivo: calculator
+com.vivo.compass	ask	vivo: компас	vivo: компас	vivo: compass
+com.vivo.demovideo	ok	vivo: демо-видео для магазинов	vivo: демо-відео для магазинів	vivo: retail demo video
+com.vivo.devicereg	base	vivo: регистрация устройства	vivo: реєстрація пристрою	vivo: device registration
+com.vivo.easyshare	ask	vivo: EasyShare (перенос данных)	vivo: EasyShare (перенесення даних)	vivo: EasyShare
+com.vivo.email	ask	vivo: почта	vivo: пошта	vivo: email
+com.vivo.engineercamera	base	vivo: инженерный тест камеры	vivo: інженерний тест камери	vivo: engineer camera test
+com.vivo.ewarranty	base	vivo: электронная гарантия	vivo: електронна гарантія	vivo: e-warranty
+com.vivo.feedback	ok	vivo: отзывы и отчёты	vivo: відгуки та звіти	vivo: feedback
+com.vivo.fingerprintengineer	base	vivo: тест сканера отпечатка	vivo: тест сканера відбитка	vivo: fingerprint test
+com.vivo.floatingball	ask	vivo: плавающий шар	vivo: плаваюча куля	vivo: floating ball
+com.vivo.game	ask	vivo: игровой центр	vivo: ігровий центр	vivo: game center
+com.vivo.gamecube	ask	vivo: игровой режим	vivo: ігровий режим	vivo: game cube
+com.vivo.globalsearch	ask	vivo: поиск	vivo: пошук	vivo: search
+com.vivo.hiboard	ask	vivo: лента слева (Jovi)	vivo: стрічка ліворуч (Jovi)	vivo: Jovi home feed
+com.vivo.magazine	ok	vivo: «Журнал» экрана блокировки	vivo: «Журнал» екрана блокування	vivo: lock screen magazine
+com.vivo.notes	ask	vivo: заметки	vivo: нотатки	vivo: notes
+com.vivo.phoneinstructions	ok	vivo: инструкция	vivo: інструкція	vivo: instructions
+com.vivo.puresearch	ask	vivo: поиск	vivo: пошук	vivo: search
+com.vivo.quickpay	ask	vivo: быстрая оплата	vivo: швидка оплата	vivo: quick pay
+com.vivo.share	ask	vivo: обмен файлами	vivo: обмін файлами	vivo: share
+com.vivo.smartLife	ask	vivo: умный дом	vivo: розумний дім	vivo: smart life
+com.vivo.soundrecorder	ask	vivo: диктофон	vivo: диктофон	vivo: recorder
+com.vivo.space	ask	vivo: vivo Space (форум, магазин)	vivo: vivo Space (форум, магазин)	vivo: vivo Space
+com.vivo.unionpay	ok	vivo: UnionPay (Китай)	vivo: UnionPay (Китай)	vivo: UnionPay (China)
+com.vivo.vhome	ask	vivo: умный дом	vivo: розумний дім	vivo: vHome
+com.vivo.videoeditor	ask	vivo: видеоредактор	vivo: відеоредактор	vivo: video editor
+com.vivo.vivokaraoke	ask	vivo: караоке	vivo: караоке	vivo: karaoke
+com.vivo.wallet	ask	vivo: кошелёк	vivo: гаманець	vivo: wallet
+com.vivo.weather	ask	vivo: погода	vivo: погода	vivo: weather
+com.vivo.wifiengineermode	base	vivo: инженерный тест Wi-Fi	vivo: інженерний тест Wi-Fi	vivo: Wi-Fi engineer mode
+com.wsomacp	base	Настройки оператора по SMS (OMA CP)	Налаштування оператора через SMS (OMA CP)	Carrier SMS config (OMA CP)
+com.xiaomi.ab	ok	Xiaomi: рекламная служба	Xiaomi: рекламна служба	Xiaomi: ad service
+com.xiaomi.aiasst.service	ask	Xiaomi: ИИ-помощник звонков	Xiaomi: ШІ-помічник дзвінків	Xiaomi: AI call assistant
+com.xiaomi.aiasst.vision	ask	Xiaomi: ИИ-субтитры	Xiaomi: ШІ-субтитри	Xiaomi: AI subtitles
+com.xiaomi.aireco	ask	Xiaomi: ИИ-рекомендации	Xiaomi: ШІ-рекомендації	Xiaomi: AI recommendations
+com.xiaomi.barrage	ask	Xiaomi: всплывающие уведомления в играх	Xiaomi: спливаючі сповіщення в іграх	Xiaomi: game notifications overlay
+com.xiaomi.bttester	base	Xiaomi: тест Bluetooth	Xiaomi: тест Bluetooth	Xiaomi: Bluetooth tester
+com.xiaomi.calendar	ask	Xiaomi: календарь	Xiaomi: календар	Xiaomi: Calendar
+com.xiaomi.cameratools	ask	Xiaomi: инструменты камеры	Xiaomi: інструменти камери	Xiaomi: camera tools
+com.xiaomi.channel	ok	Xiaomi: мессенджер MiTalk (Китай)	Xiaomi: месенджер MiTalk (Китай)	Xiaomi: MiTalk (China)
+com.xiaomi.digitalkey	ask	Xiaomi: цифровой ключ	Xiaomi: цифровий ключ	Xiaomi: digital key
+com.xiaomi.gamecenter	ask	Xiaomi: игровой центр	Xiaomi: ігровий центр	Xiaomi: Game Center
+com.xiaomi.gamecenter.sdk.service	ask	Xiaomi: игровой центр (служба)	Xiaomi: ігровий центр (служба)	Xiaomi: Game Center service
+com.xiaomi.jr	ok	Xiaomi: финансы (Китай)	Xiaomi: фінанси (Китай)	Xiaomi: finance (China)
+com.xiaomi.lens	ask	Xiaomi Lens	Xiaomi Lens	Xiaomi Lens
+com.xiaomi.market	ask	Xiaomi: магазин приложений	Xiaomi: магазин застосунків	Xiaomi: app store
+com.xiaomi.mi_connect_service	ask	Xiaomi: связь устройств Xiaomi	Xiaomi: зв’язок пристроїв Xiaomi	Xiaomi: Mi Connect
+com.xiaomi.mibrain.speech	ask	Xiaomi: распознавание речи	Xiaomi: розпізнавання мовлення	Xiaomi: speech engine
+com.xiaomi.micloud.sdk	ask	Xiaomi Cloud (SDK)	Xiaomi Cloud (SDK)	Xiaomi Cloud SDK
+com.xiaomi.migameservice	ask	Xiaomi: игровой турбо-режим	Xiaomi: ігровий турбо-режим	Xiaomi: Game Turbo service
+com.xiaomi.miplay_client	ask	Xiaomi: MiPlay (трансляция)	Xiaomi: MiPlay (трансляція)	Xiaomi: MiPlay casting
+com.xiaomi.mircs	ask	Xiaomi: RCS-сообщения	Xiaomi: RCS-повідомлення	Xiaomi: RCS messaging
+com.xiaomi.mirecycle	ok	Xiaomi: утилизация телефона (Китай)	Xiaomi: утилізація телефону (Китай)	Xiaomi: phone recycling (China)
+com.xiaomi.mirror	ask	Xiaomi: экран телефона на ПК	Xiaomi: екран телефону на ПК	Xiaomi: phone mirror on PC
+com.xiaomi.mis	base	Xiaomi: служба информации	Xiaomi: служба інформації	Xiaomi: info service
+com.xiaomi.mtb	base	Xiaomi: тест модема	Xiaomi: тест модему	Xiaomi: modem test
+com.xiaomi.o2o	ok	Xiaomi: предложения сервисов (Китай)	Xiaomi: пропозиції сервісів (Китай)	Xiaomi: O2O offers (China)
+com.xiaomi.oobhelper	base	Xiaomi: помощник первой настройки	Xiaomi: помічник першого налаштування	Xiaomi: setup helper
+com.xiaomi.oversea.ecom	ok	Xiaomi: покупки (реклама)	Xiaomi: покупки (реклама)	Xiaomi: e-commerce (ads)
+com.xiaomi.pass	ask	Xiaomi: пропуска и карты	Xiaomi: перепустки й картки	Xiaomi: passes & cards
+com.xiaomi.security.onetrack	ok	Xiaomi: сбор статистики OneTrack	Xiaomi: збір статистики OneTrack	Xiaomi: OneTrack statistics
+com.xiaomi.shop	ask	Xiaomi Store (Китай)	Xiaomi Store (Китай)	Xiaomi Store (China)
+com.xiaomi.smarthome	ask	Mi Home (умный дом)	Mi Home (розумний дім)	Mi Home (smart home)
+com.xiaomi.upnp	ask	Xiaomi: трансляция DLNA	Xiaomi: трансляція DLNA	Xiaomi: DLNA casting
+com.xiaomi.vipaccount	ask	Xiaomi: VIP-аккаунт	Xiaomi: VIP-акаунт	Xiaomi: VIP account
+com.xiaomi.xaee	base	Xiaomi: служба ИИ	Xiaomi: служба ШІ	Xiaomi: AI service
+com.xiaomi.youpin	ask	Xiaomi Youpin (магазин)	Xiaomi Youpin (магазин)	Xiaomi Youpin (shop)
+com.yahoo.mobile.client.android.weather	ok	Yahoo Погода	Yahoo Погода	Yahoo Weather
+com.zaz.translate	ask	Infinix/Tecno: Hi Translate	Infinix/Tecno: Hi Translate	Infinix/Tecno: Hi Translate
+com.zhiliaoapp.musically	ask	TikTok	TikTok	TikTok
+flipboard.app	ok	Flipboard (новости)	Flipboard (новини)	Flipboard (news)
+flipboard.boxer.app	ok	Flipboard (лента на рабочем столе)	Flipboard (стрічка на робочому столі)	Flipboard home feed
+net.oneplus.commonlogtool	ok	OnePlus: сбор журналов	OnePlus: збір журналів	OnePlus: log tool
+net.oneplus.forums	ask	OnePlus Community	OnePlus Community	OnePlus Community
+net.oneplus.odm	base	OnePlus: сбор данных устройства	OnePlus: збір даних пристрою	OnePlus: device data
+net.oneplus.odm.provider	base	OnePlus: сбор данных устройства	OnePlus: збір даних пристрою	OnePlus: device data provider
+net.oneplus.push	ask	OnePlus: push-уведомления	OnePlus: push-сповіщення	OnePlus: push messages
+net.oneplus.weather	ask	OnePlus: погода	OnePlus: погода	OnePlus: Weather
+net.oneplus.widget	ask	OnePlus: виджеты	OnePlus: віджети	OnePlus: widgets
+tv.peel.samsung.app	ok	Samsung: пульт Peel (реклама)	Samsung: пульт Peel (реклама)	Samsung: Peel remote (ads)
