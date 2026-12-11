@@ -1,4 +1,4 @@
-#version	2026112801
+#version	2026121101
 package	level	ru	uk	en
 android.autoinstalls.config.samsung	ok	Samsung: доустанавливает «рекомендованные» приложения	Samsung: доінстальовує «рекомендовані» застосунки	Samsung: installs “recommended” apps
 cn.oneplus.photos	ok	OnePlus: «Снято на OnePlus» (Китай)	OnePlus: «Знято на OnePlus» (Китай)	OnePlus: Shot on OnePlus (China)
@@ -7,10 +7,17 @@ com.LogiaGroup.LogiaDeck	ok	Logia: доустановка приложений (
 com.afmobi.boomplayer	ask	Boomplay (музыка с рекламой)	Boomplay (музика з рекламою)	Boomplay (music with ads)
 com.agoda.mobile.consumer	ask	Agoda	Agoda	Agoda
 com.alibaba.aliexpresshd	ask	AliExpress	AliExpress	AliExpress
+com.amazon.aa	ok	Amazon Assistant: следит за покупками и показывает предложения	Amazon Assistant: стежить за покупками й показує пропозиції	Amazon Assistant: tracks shopping and shows offers
+com.amazon.aa.attribution	ok	Amazon Assistant: учёт переходов для рекламы	Amazon Assistant: облік переходів для реклами	Amazon Assistant: ad attribution
+com.amazon.amazonvideo.livingroom	ask	Amazon Prime Video (версия для больших экранов)	Amazon Prime Video (версія для великих екранів)	Amazon Prime Video (big-screen version)
 com.amazon.appmanager	ok	Amazon: установщик приложений	Amazon: інсталятор застосунків	Amazon: app manager
 com.amazon.avod.thirdpartyclient	ask	Amazon Prime Video	Amazon Prime Video	Amazon Prime Video
+com.amazon.clouddrive.photos	ask	Amazon Photos: облако для фото	Amazon Photos: хмара для фото	Amazon Photos: photo cloud
+com.amazon.fv	ask	Amazon: набор приложений и покупок Amazon	Amazon: набір застосунків і покупок Amazon	Amazon: Amazon app suite
 com.amazon.kindle	ask	Amazon Kindle	Amazon Kindle	Amazon Kindle
+com.amazon.mShop.android	ask	Amazon Shopping	Amazon Shopping	Amazon Shopping
 com.amazon.mShop.android.shopping	ask	Amazon Shopping	Amazon Shopping	Amazon Shopping
+com.amazon.mShop.android.shopping.vpl	ask	Amazon Shopping (предустановленная версия)	Amazon Shopping (передвстановлена версія)	Amazon Shopping (preinstalled build)
 com.amazon.mp3	ask	Amazon Music	Amazon Music	Amazon Music
 com.amazon.venezia	ask	Amazon Appstore	Amazon Appstore	Amazon Appstore
 com.android.bips	ask	Android: встроенная служба печати	Android: вбудована служба друку	Android: default print service
@@ -56,6 +63,23 @@ com.aura.oobe.samsung.gl	ok	Samsung: предложения приложений
 com.bbk.appstore	ask	vivo: магазин приложений (реклама)	vivo: магазин застосунків (реклама)	vivo: App Store (ads)
 com.bbk.cloud	ask	vivo Cloud	vivo Cloud	vivo Cloud
 com.bbk.iqoo.logsystem	ok	vivo: сбор журналов	vivo: збір журналів	vivo: log system
+com.blackview.ai.doki	ask	Blackview: ИИ-помощник Hi Doki	Blackview: ШІ-помічник Hi Doki	Blackview: Hi Doki AI assistant
+com.blackview.ai.imagex	ask	Blackview: ИИ-обработка фото ImageX	Blackview: ШІ-обробка фото ImageX	Blackview: ImageX AI photo editor
+com.blackview.ai.soundle	ask	Blackview: ИИ-музыка Soundle	Blackview: ШІ-музика Soundle	Blackview: Soundle AI music
+com.blackview.ai.vidgen	ask	Blackview: ИИ-видео VidGen	Blackview: ШІ-відео VidGen	Blackview: VidGen AI video
+com.blackview.app.cloudfolder	ok	Blackview: папка «Рекомендуемые приложения» (реклама)	Blackview: тека «Рекомендовані застосунки» (реклама)	Blackview: “Recommended apps” folder (ads)
+com.blackview.appsedge	ask	Blackview: боковая панель приложений	Blackview: бічна панель застосунків	Blackview: apps edge panel
+com.blackview.artorial.client	ask	Blackview: SmartArt (рисунки)	Blackview: SmartArt (малюнки)	Blackview: SmartArt (drawing)
+com.blackview.cplog	ok	Blackview: служебные журналы	Blackview: службові журнали	Blackview: service logs
+com.blackview.dokegamecenter	ask	Blackview: игровой центр	Blackview: ігровий центр	Blackview: game center
+com.blackview.easytrans	ask	Blackview: EasyShare (передача файлов)	Blackview: EasyShare (передавання файлів)	Blackview: EasyShare (file transfer)
+com.blackview.frozenapp	ask	Blackview: «Холодильник» для приложений	Blackview: «Холодильник» для застосунків	Blackview: app freezer
+com.blackview.gamemode	ask	Blackview: игровой режим	Blackview: ігровий режим	Blackview: game mode
+com.blackview.note	ask	Blackview: блокнот	Blackview: блокнот	Blackview: notebook
+com.blackview.searchcenter	ask	Blackview: центр поиска	Blackview: центр пошуку	Blackview: search center
+com.blackview.useguide	ok	Blackview: руководство пользователя	Blackview: посібник користувача	Blackview: user manual
+com.blackview.userfeedback	ok	Blackview: отправка отзывов и отчётов	Blackview: надсилання відгуків і звітів	Blackview: feedback and reports
+com.blackview.weather	ask	Blackview: погода	Blackview: погода	Blackview: weather
 com.booking	ask	Booking.com	Booking.com	Booking.com
 com.cleanmaster.mguard	ask	Clean Master (реклама)	Clean Master (реклама)	Clean Master (ads)
 com.coloros.activation	base	OPPO/realme: электронная гарантия	OPPO/realme: електронна гарантія	OPPO/realme: e-warranty
@@ -290,6 +314,11 @@ com.ironsource.appcloud.oobe.hutchison	ok	ironSource: предложения п�
 com.ironsource.aura.oobe	ok	ironSource: предложения приложений при настройке (реклама)	ironSource: пропозиції застосунків під час налаштування (реклама)	ironSource: setup app offers (ads)
 com.lenovo.leos.appstore	ask	Lenovo: магазин приложений	Lenovo: магазин застосунків	Lenovo: app store
 com.lenovo.leos.cloud.sync	ask	Lenovo: облачная синхронизация	Lenovo: хмарна синхронізація	Lenovo: cloud sync
+com.lenovo.levoice.caption	ask	Lenovo: живые субтитры	Lenovo: живі субтитри	Lenovo: live captions
+com.lenovo.levoice.trigger	ask	Lenovo: пробуждение голосом	Lenovo: пробудження голосом	Lenovo: voice wake-up
+com.lenovo.levoice_agent	ask	Lenovo: голосовой помощник и разблокировка голосом	Lenovo: голосовий помічник і розблокування голосом	Lenovo: voice assistant and voice unlock
+com.lenovo.levoice_notes	ask	Lenovo: ИИ-заметки	Lenovo: ШІ-нотатки	Lenovo: AI notes
+com.lenovo.lsf.user	ask	Lenovo ID: аккаунт Lenovo	Lenovo ID: акаунт Lenovo	Lenovo ID: Lenovo account
 com.lenovo.weathercenter	ask	Lenovo: погода	Lenovo: погода	Lenovo: weather
 com.mediatek.duraspeed	ask	MediaTek: DuraSpeed (ускорение)	MediaTek: DuraSpeed (прискорення)	MediaTek: DuraSpeed
 com.mediatek.engineermode	base	MediaTek: инженерное меню	MediaTek: інженерне меню	MediaTek: engineer mode
@@ -821,6 +850,9 @@ com.swiftkey.swiftkeyconfigurator	base	SwiftKey: настройщик	SwiftKey: 
 com.talpa.hiservice	base	Infinix/Tecno: служба языков	Infinix/Tecno: служба мов	Infinix/Tecno: language service
 com.talpa.share	ask	Infinix/Tecno: XShare (обмен файлами)	Infinix/Tecno: XShare (обмін файлами)	Infinix/Tecno: XShare
 com.tblenovo.lewea	ok	Lenovo: виджет погоды с рекламой	Lenovo: віджет погоди з рекламою	Lenovo: weather widget with ads
+com.tcl.android.launcher.hotapp	ok	TCL: «Популярные приложения» (реклама)	TCL: «Популярні застосунки» (реклама)	TCL: “Hot apps” (ads)
+com.tcl.kidsmode	ask	TCL: детский режим	TCL: дитячий режим	TCL: kids mode
+com.tcl.usercare	ok	TCL: центр поддержки	TCL: центр підтримки	TCL: support center
 com.touchtype.swiftkey	ask	Клавиатура SwiftKey	Клавіатура SwiftKey	SwiftKey keyboard
 com.transsion.aftersalecalibrationtool	base	Infinix/Tecno: сервисная калибровка	Infinix/Tecno: сервісне калібрування	Infinix/Tecno: after-sale calibration
 com.transsion.agingfunction	base	Infinix/Tecno: заводской тест старения	Infinix/Tecno: заводський тест старіння	Infinix/Tecno: aging test
@@ -943,6 +975,21 @@ com.xiaomi.youpin	ask	Xiaomi Youpin (магазин)	Xiaomi Youpin (магази
 com.yahoo.mobile.client.android.weather	ok	Yahoo Погода	Yahoo Погода	Yahoo Weather
 com.zaz.translate	ask	Infinix/Tecno: Hi Translate	Infinix/Tecno: Hi Translate	Infinix/Tecno: Hi Translate
 com.zhiliaoapp.musically	ask	TikTok	TikTok	TikTok
+com.zui.antitheft	ask	Lenovo ZUI: поиск устройства	Lenovo ZUI: пошук пристрою	Lenovo ZUI: find my device
+com.zui.browser	ask	Lenovo ZUI: браузер	Lenovo ZUI: браузер	Lenovo ZUI: browser
+com.zui.bugtogo	ok	Lenovo ZUI: сбор отчётов об ошибках и данных	Lenovo ZUI: збір звітів про помилки й даних	Lenovo ZUI: bug and data collection
+com.zui.camera.avatar	ask	Lenovo ZUI: аватары из камеры	Lenovo ZUI: аватари з камери	Lenovo ZUI: camera avatars
+com.zui.continuity	ask	Lenovo ZUI: Lenovo One (связь с компьютером)	Lenovo ZUI: Lenovo One (зв'язок із комп'ютером)	Lenovo ZUI: Lenovo One (PC link)
+com.zui.davdroid	ask	Lenovo ZUI: синхронизация с iCloud	Lenovo ZUI: синхронізація з iCloud	Lenovo ZUI: iCloud sync
+com.zui.deviceidservice	ask	Lenovo ZUI: идентификатор устройства для аналитики	Lenovo ZUI: ідентифікатор пристрою для аналітики	Lenovo ZUI: device ID for analytics
+com.zui.game.service	ask	Lenovo ZUI: игровой сервис	Lenovo ZUI: ігровий сервіс	Lenovo ZUI: game service
+com.zui.oneime	ask	Lenovo ZUI: ввод с компьютера для Lenovo One	Lenovo ZUI: введення з комп'ютера для Lenovo One	Lenovo ZUI: PC input for Lenovo One
+com.zui.tassistent	ok	Lenovo ZUI: статистика помощника	Lenovo ZUI: статистика помічника	Lenovo ZUI: assistant tracking
+com.zui.userexperience	ok	Lenovo ZUI: программа улучшения (статистика использования)	Lenovo ZUI: програма покращення (статистика використання)	Lenovo ZUI: user experience program (usage stats)
+com.zui.wallet	ok	Lenovo ZUI: китайский кошелёк	Lenovo ZUI: китайський гаманець	Lenovo ZUI: Chinese wallet
+com.zui.weather	ask	Lenovo ZUI: погода	Lenovo ZUI: погода	Lenovo ZUI: weather
+com.zui.wifip2p	ask	Lenovo ZUI: передача файлов Lenovo One	Lenovo ZUI: передавання файлів Lenovo One	Lenovo ZUI: Lenovo One file transfer
+com.zui.xlog	ok	Lenovo ZUI: скрытые журналы и статистика приложений	Lenovo ZUI: приховані журнали й статистика застосунків	Lenovo ZUI: hidden logs and app usage stats
 flipboard.app	ok	Flipboard (новости)	Flipboard (новини)	Flipboard (news)
 flipboard.boxer.app	ok	Flipboard (лента на рабочем столе)	Flipboard (стрічка на робочому столі)	Flipboard home feed
 net.oneplus.commonlogtool	ok	OnePlus: сбор журналов	OnePlus: збір журналів	OnePlus: log tool
